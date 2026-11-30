@@ -1,0 +1,3554 @@
+{
+  "numero_fotos": 290,
+  "classes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z",
+    "del",
+    "nothing",
+    "space"
+  ],
+  "resolucao": [
+    160,
+    160
+  ],
+  "resultados": {
+    "original": {
+      "acertos": 88,
+      "erros": 202,
+      "accuracy": 0.30344827586206896,
+      "f1_macro": 0.2717606303520279,
+      "confianca_acertos": {
+        "media": 0.8164176940917969,
+        "mediana": 0.8620564937591553
+      },
+      "confianca_erros": {
+        "media": 0.6328902840614319,
+        "mediana": 0.6260581612586975
+      }
+    },
+    "com_aumento": {
+      "acertos": 93,
+      "erros": 197,
+      "accuracy": 0.32068965517241377,
+      "f1_macro": 0.305268083145805,
+      "confianca_acertos": {
+        "media": 0.778572142124176,
+        "mediana": 0.8462887406349182
+      },
+      "confianca_erros": {
+        "media": 0.6343594789505005,
+        "mediana": 0.6247603297233582
+      }
+    }
+  },
+  "previsoes_por_foto": {
+    "original": [
+      {
+        "foto": "A/A_1.jpeg",
+        "classe_real": "A",
+        "classe_prevista": "E",
+        "confianca": 0.43037447333335876
+      },
+      {
+        "foto": "A/A_10.jpeg",
+        "classe_real": "A",
+        "classe_prevista": "T",
+        "confianca": 0.5119785666465759
+      },
+      {
+        "foto": "A/A_2.jpeg",
+        "classe_real": "A",
+        "classe_prevista": "O",
+        "confianca": 0.41280797123908997
+      },
+      {
+        "foto": "A/A_3.jpeg",
+        "classe_real": "A",
+        "classe_prevista": "W",
+        "confianca": 0.758069634437561
+      },
+      {
+        "foto": "A/A_4.jpeg",
+        "classe_real": "A",
+        "classe_prevista": "E",
+        "confianca": 0.4143837094306946
+      },
+      {
+        "foto": "A/A_5.jpeg",
+        "classe_real": "A",
+        "classe_prevista": "E",
+        "confianca": 0.6324906349182129
+      },
+      {
+        "foto": "A/A_6.jpeg",
+        "classe_real": "A",
+        "classe_prevista": "T",
+        "confianca": 0.820854127407074
+      },
+      {
+        "foto": "A/A_7.jpeg",
+        "classe_real": "A",
+        "classe_prevista": "Z",
+        "confianca": 0.6200351715087891
+      },
+      {
+        "foto": "A/A_8.jpeg",
+        "classe_real": "A",
+        "classe_prevista": "T",
+        "confianca": 0.36037173867225647
+      },
+      {
+        "foto": "A/A_9.jpeg",
+        "classe_real": "A",
+        "classe_prevista": "T",
+        "confianca": 0.6731501221656799
+      },
+      {
+        "foto": "B/B_1.jpeg",
+        "classe_real": "B",
+        "classe_prevista": "B",
+        "confianca": 0.7370118498802185
+      },
+      {
+        "foto": "B/B_10.jpeg",
+        "classe_real": "B",
+        "classe_prevista": "E",
+        "confianca": 0.42401209473609924
+      },
+      {
+        "foto": "B/B_2.jpeg",
+        "classe_real": "B",
+        "classe_prevista": "B",
+        "confianca": 0.9139050841331482
+      },
+      {
+        "foto": "B/B_3.jpeg",
+        "classe_real": "B",
+        "classe_prevista": "B",
+        "confianca": 0.6811872720718384
+      },
+      {
+        "foto": "B/B_4.jpeg",
+        "classe_real": "B",
+        "classe_prevista": "B",
+        "confianca": 0.9800969958305359
+      },
+      {
+        "foto": "B/B_5.jpeg",
+        "classe_real": "B",
+        "classe_prevista": "B",
+        "confianca": 0.994997501373291
+      },
+      {
+        "foto": "B/B_6.jpeg",
+        "classe_real": "B",
+        "classe_prevista": "E",
+        "confianca": 0.6563630104064941
+      },
+      {
+        "foto": "B/B_7.jpeg",
+        "classe_real": "B",
+        "classe_prevista": "E",
+        "confianca": 0.8572635650634766
+      },
+      {
+        "foto": "B/B_8.jpeg",
+        "classe_real": "B",
+        "classe_prevista": "E",
+        "confianca": 0.9335845112800598
+      },
+      {
+        "foto": "B/B_9.jpeg",
+        "classe_real": "B",
+        "classe_prevista": "E",
+        "confianca": 0.751478374004364
+      },
+      {
+        "foto": "C/C_1.jpeg",
+        "classe_real": "C",
+        "classe_prevista": "O",
+        "confianca": 0.6310913562774658
+      },
+      {
+        "foto": "C/C_10.jpeg",
+        "classe_real": "C",
+        "classe_prevista": "J",
+        "confianca": 0.3155759871006012
+      },
+      {
+        "foto": "C/C_2.jpeg",
+        "classe_real": "C",
+        "classe_prevista": "C",
+        "confianca": 0.5472971796989441
+      },
+      {
+        "foto": "C/C_3.jpeg",
+        "classe_real": "C",
+        "classe_prevista": "O",
+        "confianca": 0.7826870679855347
+      },
+      {
+        "foto": "C/C_4.jpeg",
+        "classe_real": "C",
+        "classe_prevista": "O",
+        "confianca": 0.36812540888786316
+      },
+      {
+        "foto": "C/C_5.jpeg",
+        "classe_real": "C",
+        "classe_prevista": "del",
+        "confianca": 0.36948201060295105
+      },
+      {
+        "foto": "C/C_6.jpeg",
+        "classe_real": "C",
+        "classe_prevista": "J",
+        "confianca": 0.4110245406627655
+      },
+      {
+        "foto": "C/C_7.jpeg",
+        "classe_real": "C",
+        "classe_prevista": "H",
+        "confianca": 0.2702333629131317
+      },
+      {
+        "foto": "C/C_8.jpeg",
+        "classe_real": "C",
+        "classe_prevista": "O",
+        "confianca": 0.35872384905815125
+      },
+      {
+        "foto": "C/C_9.jpeg",
+        "classe_real": "C",
+        "classe_prevista": "H",
+        "confianca": 0.2743220925331116
+      },
+      {
+        "foto": "D/D_1.jpeg",
+        "classe_real": "D",
+        "classe_prevista": "V",
+        "confianca": 0.9673042893409729
+      },
+      {
+        "foto": "D/D_10.jpeg",
+        "classe_real": "D",
+        "classe_prevista": "I",
+        "confianca": 0.8387941718101501
+      },
+      {
+        "foto": "D/D_2.jpeg",
+        "classe_real": "D",
+        "classe_prevista": "V",
+        "confianca": 0.9214624166488647
+      },
+      {
+        "foto": "D/D_3.jpeg",
+        "classe_real": "D",
+        "classe_prevista": "W",
+        "confianca": 0.5209112167358398
+      },
+      {
+        "foto": "D/D_4.jpeg",
+        "classe_real": "D",
+        "classe_prevista": "V",
+        "confianca": 0.9100663065910339
+      },
+      {
+        "foto": "D/D_5.jpeg",
+        "classe_real": "D",
+        "classe_prevista": "V",
+        "confianca": 0.9864481687545776
+      },
+      {
+        "foto": "D/D_6.jpeg",
+        "classe_real": "D",
+        "classe_prevista": "I",
+        "confianca": 0.7023569941520691
+      },
+      {
+        "foto": "D/D_7.jpeg",
+        "classe_real": "D",
+        "classe_prevista": "I",
+        "confianca": 0.626585066318512
+      },
+      {
+        "foto": "D/D_8.jpeg",
+        "classe_real": "D",
+        "classe_prevista": "I",
+        "confianca": 0.9090196490287781
+      },
+      {
+        "foto": "D/D_9.jpeg",
+        "classe_real": "D",
+        "classe_prevista": "I",
+        "confianca": 0.9569171071052551
+      },
+      {
+        "foto": "E/E_1.jpeg",
+        "classe_real": "E",
+        "classe_prevista": "E",
+        "confianca": 0.9947865009307861
+      },
+      {
+        "foto": "E/E_10.jpeg",
+        "classe_real": "E",
+        "classe_prevista": "E",
+        "confianca": 0.6846079230308533
+      },
+      {
+        "foto": "E/E_2.jpeg",
+        "classe_real": "E",
+        "classe_prevista": "E",
+        "confianca": 0.9984684586524963
+      },
+      {
+        "foto": "E/E_3.jpeg",
+        "classe_real": "E",
+        "classe_prevista": "E",
+        "confianca": 0.8685913681983948
+      },
+      {
+        "foto": "E/E_4.jpeg",
+        "classe_real": "E",
+        "classe_prevista": "E",
+        "confianca": 0.9915584325790405
+      },
+      {
+        "foto": "E/E_5.jpeg",
+        "classe_real": "E",
+        "classe_prevista": "E",
+        "confianca": 0.9657815098762512
+      },
+      {
+        "foto": "E/E_6.jpeg",
+        "classe_real": "E",
+        "classe_prevista": "E",
+        "confianca": 0.91197669506073
+      },
+      {
+        "foto": "E/E_7.jpeg",
+        "classe_real": "E",
+        "classe_prevista": "E",
+        "confianca": 0.8839125037193298
+      },
+      {
+        "foto": "E/E_8.jpeg",
+        "classe_real": "E",
+        "classe_prevista": "E",
+        "confianca": 0.9581676125526428
+      },
+      {
+        "foto": "E/E_9.jpeg",
+        "classe_real": "E",
+        "classe_prevista": "E",
+        "confianca": 0.9571506381034851
+      },
+      {
+        "foto": "F/F_1.jpeg",
+        "classe_real": "F",
+        "classe_prevista": "W",
+        "confianca": 0.9997065663337708
+      },
+      {
+        "foto": "F/F_10.jpeg",
+        "classe_real": "F",
+        "classe_prevista": "F",
+        "confianca": 0.9858537912368774
+      },
+      {
+        "foto": "F/F_2.jpeg",
+        "classe_real": "F",
+        "classe_prevista": "W",
+        "confianca": 0.9997065663337708
+      },
+      {
+        "foto": "F/F_3.jpeg",
+        "classe_real": "F",
+        "classe_prevista": "W",
+        "confianca": 0.9970523118972778
+      },
+      {
+        "foto": "F/F_4.jpeg",
+        "classe_real": "F",
+        "classe_prevista": "W",
+        "confianca": 0.7159899473190308
+      },
+      {
+        "foto": "F/F_5.jpeg",
+        "classe_real": "F",
+        "classe_prevista": "V",
+        "confianca": 0.748528003692627
+      },
+      {
+        "foto": "F/F_6.jpeg",
+        "classe_real": "F",
+        "classe_prevista": "F",
+        "confianca": 0.7348088026046753
+      },
+      {
+        "foto": "F/F_7.jpeg",
+        "classe_real": "F",
+        "classe_prevista": "F",
+        "confianca": 0.9942229390144348
+      },
+      {
+        "foto": "F/F_8.jpeg",
+        "classe_real": "F",
+        "classe_prevista": "F",
+        "confianca": 0.9947453737258911
+      },
+      {
+        "foto": "F/F_9.jpeg",
+        "classe_real": "F",
+        "classe_prevista": "F",
+        "confianca": 0.9861268997192383
+      },
+      {
+        "foto": "G/G_1.jpeg",
+        "classe_real": "G",
+        "classe_prevista": "J",
+        "confianca": 0.37007007002830505
+      },
+      {
+        "foto": "G/G_10.jpeg",
+        "classe_real": "G",
+        "classe_prevista": "Z",
+        "confianca": 0.7614465951919556
+      },
+      {
+        "foto": "G/G_2.jpeg",
+        "classe_real": "G",
+        "classe_prevista": "J",
+        "confianca": 0.3829821050167084
+      },
+      {
+        "foto": "G/G_3.jpeg",
+        "classe_real": "G",
+        "classe_prevista": "R",
+        "confianca": 0.49501773715019226
+      },
+      {
+        "foto": "G/G_4.jpeg",
+        "classe_real": "G",
+        "classe_prevista": "N",
+        "confianca": 0.637871265411377
+      },
+      {
+        "foto": "G/G_5.jpeg",
+        "classe_real": "G",
+        "classe_prevista": "Z",
+        "confianca": 0.47512173652648926
+      },
+      {
+        "foto": "G/G_6.jpeg",
+        "classe_real": "G",
+        "classe_prevista": "Z",
+        "confianca": 0.6100025773048401
+      },
+      {
+        "foto": "G/G_7.jpeg",
+        "classe_real": "G",
+        "classe_prevista": "Z",
+        "confianca": 0.6622410416603088
+      },
+      {
+        "foto": "G/G_8.jpeg",
+        "classe_real": "G",
+        "classe_prevista": "G",
+        "confianca": 0.33276236057281494
+      },
+      {
+        "foto": "G/G_9.jpeg",
+        "classe_real": "G",
+        "classe_prevista": "Z",
+        "confianca": 0.5817961096763611
+      },
+      {
+        "foto": "H/H_1.jpeg",
+        "classe_real": "H",
+        "classe_prevista": "J",
+        "confianca": 0.37007007002830505
+      },
+      {
+        "foto": "H/H_10.jpeg",
+        "classe_real": "H",
+        "classe_prevista": "H",
+        "confianca": 0.5160732269287109
+      },
+      {
+        "foto": "H/H_2.jpeg",
+        "classe_real": "H",
+        "classe_prevista": "J",
+        "confianca": 0.3829821050167084
+      },
+      {
+        "foto": "H/H_3.jpeg",
+        "classe_real": "H",
+        "classe_prevista": "R",
+        "confianca": 0.49501773715019226
+      },
+      {
+        "foto": "H/H_4.jpeg",
+        "classe_real": "H",
+        "classe_prevista": "N",
+        "confianca": 0.637871265411377
+      },
+      {
+        "foto": "H/H_5.jpeg",
+        "classe_real": "H",
+        "classe_prevista": "Z",
+        "confianca": 0.47512173652648926
+      },
+      {
+        "foto": "H/H_6.jpeg",
+        "classe_real": "H",
+        "classe_prevista": "K",
+        "confianca": 0.5999569892883301
+      },
+      {
+        "foto": "H/H_7.jpeg",
+        "classe_real": "H",
+        "classe_prevista": "K",
+        "confianca": 0.6118772029876709
+      },
+      {
+        "foto": "H/H_8.jpeg",
+        "classe_real": "H",
+        "classe_prevista": "K",
+        "confianca": 0.589451014995575
+      },
+      {
+        "foto": "H/H_9.jpeg",
+        "classe_real": "H",
+        "classe_prevista": "H",
+        "confianca": 0.6263688802719116
+      },
+      {
+        "foto": "I/I_1.jpeg",
+        "classe_real": "I",
+        "classe_prevista": "W",
+        "confianca": 0.5632514357566833
+      },
+      {
+        "foto": "I/I_10.jpeg",
+        "classe_real": "I",
+        "classe_prevista": "Z",
+        "confianca": 0.4697461426258087
+      },
+      {
+        "foto": "I/I_2.jpeg",
+        "classe_real": "I",
+        "classe_prevista": "E",
+        "confianca": 0.5286579728126526
+      },
+      {
+        "foto": "I/I_3.jpeg",
+        "classe_real": "I",
+        "classe_prevista": "Y",
+        "confianca": 0.21444743871688843
+      },
+      {
+        "foto": "I/I_4.jpeg",
+        "classe_real": "I",
+        "classe_prevista": "N",
+        "confianca": 0.2537854015827179
+      },
+      {
+        "foto": "I/I_5.jpeg",
+        "classe_real": "I",
+        "classe_prevista": "E",
+        "confianca": 0.4047571122646332
+      },
+      {
+        "foto": "I/I_6.jpeg",
+        "classe_real": "I",
+        "classe_prevista": "Z",
+        "confianca": 0.4922069311141968
+      },
+      {
+        "foto": "I/I_7.jpeg",
+        "classe_real": "I",
+        "classe_prevista": "Z",
+        "confianca": 0.6075630784034729
+      },
+      {
+        "foto": "I/I_8.jpeg",
+        "classe_real": "I",
+        "classe_prevista": "Z",
+        "confianca": 0.48004522919654846
+      },
+      {
+        "foto": "I/I_9.jpeg",
+        "classe_real": "I",
+        "classe_prevista": "Z",
+        "confianca": 0.3717231750488281
+      },
+      {
+        "foto": "J/J_1.jpeg",
+        "classe_real": "J",
+        "classe_prevista": "E",
+        "confianca": 0.4851973354816437
+      },
+      {
+        "foto": "J/J_10.jpeg",
+        "classe_real": "J",
+        "classe_prevista": "J",
+        "confianca": 0.8458138108253479
+      },
+      {
+        "foto": "J/J_2.jpeg",
+        "classe_real": "J",
+        "classe_prevista": "E",
+        "confianca": 0.6764001846313477
+      },
+      {
+        "foto": "J/J_3.jpeg",
+        "classe_real": "J",
+        "classe_prevista": "W",
+        "confianca": 0.4840891659259796
+      },
+      {
+        "foto": "J/J_4.jpeg",
+        "classe_real": "J",
+        "classe_prevista": "E",
+        "confianca": 0.5987772345542908
+      },
+      {
+        "foto": "J/J_5.jpeg",
+        "classe_real": "J",
+        "classe_prevista": "Z",
+        "confianca": 0.2901574373245239
+      },
+      {
+        "foto": "J/J_6.jpeg",
+        "classe_real": "J",
+        "classe_prevista": "J",
+        "confianca": 0.7953561544418335
+      },
+      {
+        "foto": "J/J_7.jpeg",
+        "classe_real": "J",
+        "classe_prevista": "J",
+        "confianca": 0.8256745934486389
+      },
+      {
+        "foto": "J/J_8.jpeg",
+        "classe_real": "J",
+        "classe_prevista": "J",
+        "confianca": 0.7662520408630371
+      },
+      {
+        "foto": "J/J_9.jpeg",
+        "classe_real": "J",
+        "classe_prevista": "J",
+        "confianca": 0.8347979784011841
+      },
+      {
+        "foto": "K/K_1.jpeg",
+        "classe_real": "K",
+        "classe_prevista": "W",
+        "confianca": 0.9896988272666931
+      },
+      {
+        "foto": "K/K_10.jpeg",
+        "classe_real": "K",
+        "classe_prevista": "K",
+        "confianca": 0.8947463035583496
+      },
+      {
+        "foto": "K/K_2.jpeg",
+        "classe_real": "K",
+        "classe_prevista": "W",
+        "confianca": 0.9546162486076355
+      },
+      {
+        "foto": "K/K_3.jpeg",
+        "classe_real": "K",
+        "classe_prevista": "W",
+        "confianca": 0.9011189937591553
+      },
+      {
+        "foto": "K/K_4.jpeg",
+        "classe_real": "K",
+        "classe_prevista": "V",
+        "confianca": 0.4220713973045349
+      },
+      {
+        "foto": "K/K_5.jpeg",
+        "classe_real": "K",
+        "classe_prevista": "V",
+        "confianca": 0.826823353767395
+      },
+      {
+        "foto": "K/K_6.jpeg",
+        "classe_real": "K",
+        "classe_prevista": "K",
+        "confianca": 0.8764230608940125
+      },
+      {
+        "foto": "K/K_7.jpeg",
+        "classe_real": "K",
+        "classe_prevista": "K",
+        "confianca": 0.8555216789245605
+      },
+      {
+        "foto": "K/K_8.jpeg",
+        "classe_real": "K",
+        "classe_prevista": "V",
+        "confianca": 0.48314061760902405
+      },
+      {
+        "foto": "K/K_9.jpeg",
+        "classe_real": "K",
+        "classe_prevista": "K",
+        "confianca": 0.9153962731361389
+      },
+      {
+        "foto": "L/L_1.jpeg",
+        "classe_real": "L",
+        "classe_prevista": "V",
+        "confianca": 0.45333608984947205
+      },
+      {
+        "foto": "L/L_10.jpeg",
+        "classe_real": "L",
+        "classe_prevista": "K",
+        "confianca": 0.8075464367866516
+      },
+      {
+        "foto": "L/L_2.jpeg",
+        "classe_real": "L",
+        "classe_prevista": "V",
+        "confianca": 0.6261221766471863
+      },
+      {
+        "foto": "L/L_3.jpeg",
+        "classe_real": "L",
+        "classe_prevista": "W",
+        "confianca": 0.6228974461555481
+      },
+      {
+        "foto": "L/L_4.jpeg",
+        "classe_real": "L",
+        "classe_prevista": "Y",
+        "confianca": 0.8177836537361145
+      },
+      {
+        "foto": "L/L_5.jpeg",
+        "classe_real": "L",
+        "classe_prevista": "V",
+        "confianca": 0.9856333136558533
+      },
+      {
+        "foto": "L/L_6.jpeg",
+        "classe_real": "L",
+        "classe_prevista": "K",
+        "confianca": 0.6822038888931274
+      },
+      {
+        "foto": "L/L_7.jpeg",
+        "classe_real": "L",
+        "classe_prevista": "L",
+        "confianca": 0.38957199454307556
+      },
+      {
+        "foto": "L/L_8.jpeg",
+        "classe_real": "L",
+        "classe_prevista": "I",
+        "confianca": 0.7200199365615845
+      },
+      {
+        "foto": "L/L_9.jpeg",
+        "classe_real": "L",
+        "classe_prevista": "I",
+        "confianca": 0.3385457396507263
+      },
+      {
+        "foto": "M/M_!.jpeg",
+        "classe_real": "M",
+        "classe_prevista": "W",
+        "confianca": 0.8441203236579895
+      },
+      {
+        "foto": "M/M_10.jpeg",
+        "classe_real": "M",
+        "classe_prevista": "M",
+        "confianca": 0.5196332335472107
+      },
+      {
+        "foto": "M/M_2.jpeg",
+        "classe_real": "M",
+        "classe_prevista": "W",
+        "confianca": 0.777865469455719
+      },
+      {
+        "foto": "M/M_3.jpeg",
+        "classe_real": "M",
+        "classe_prevista": "E",
+        "confianca": 0.5894943475723267
+      },
+      {
+        "foto": "M/M_4.jpeg",
+        "classe_real": "M",
+        "classe_prevista": "E",
+        "confianca": 0.6259941458702087
+      },
+      {
+        "foto": "M/M_5.jpeg",
+        "classe_real": "M",
+        "classe_prevista": "B",
+        "confianca": 0.34737589955329895
+      },
+      {
+        "foto": "M/M_6.jpeg",
+        "classe_real": "M",
+        "classe_prevista": "M",
+        "confianca": 0.632981538772583
+      },
+      {
+        "foto": "M/M_7.jpeg",
+        "classe_real": "M",
+        "classe_prevista": "M",
+        "confianca": 0.7160276770591736
+      },
+      {
+        "foto": "M/M_8.jpeg",
+        "classe_real": "M",
+        "classe_prevista": "M",
+        "confianca": 0.4758274555206299
+      },
+      {
+        "foto": "M/M_9.jpeg",
+        "classe_real": "M",
+        "classe_prevista": "M",
+        "confianca": 0.6723937392234802
+      },
+      {
+        "foto": "N/N_1.jpeg",
+        "classe_real": "N",
+        "classe_prevista": "E",
+        "confianca": 0.5287688374519348
+      },
+      {
+        "foto": "N/N_10.jpeg",
+        "classe_real": "N",
+        "classe_prevista": "O",
+        "confianca": 0.27481162548065186
+      },
+      {
+        "foto": "N/N_2.jpeg",
+        "classe_real": "N",
+        "classe_prevista": "E",
+        "confianca": 0.8260829448699951
+      },
+      {
+        "foto": "N/N_3.jpeg",
+        "classe_real": "N",
+        "classe_prevista": "W",
+        "confianca": 0.9532982707023621
+      },
+      {
+        "foto": "N/N_4.jpeg",
+        "classe_real": "N",
+        "classe_prevista": "E",
+        "confianca": 0.5674819350242615
+      },
+      {
+        "foto": "N/N_5.jpeg",
+        "classe_real": "N",
+        "classe_prevista": "E",
+        "confianca": 0.7638702988624573
+      },
+      {
+        "foto": "N/N_6.jpeg",
+        "classe_real": "N",
+        "classe_prevista": "M",
+        "confianca": 0.44484350085258484
+      },
+      {
+        "foto": "N/N_7.jpeg",
+        "classe_real": "N",
+        "classe_prevista": "N",
+        "confianca": 0.8264629244804382
+      },
+      {
+        "foto": "N/N_8.jpeg",
+        "classe_real": "N",
+        "classe_prevista": "N",
+        "confianca": 0.593238890171051
+      },
+      {
+        "foto": "N/N_9.jpeg",
+        "classe_real": "N",
+        "classe_prevista": "N",
+        "confianca": 0.4217294454574585
+      },
+      {
+        "foto": "O/O_1.jpeg",
+        "classe_real": "O",
+        "classe_prevista": "O",
+        "confianca": 0.9352694749832153
+      },
+      {
+        "foto": "O/O_10.jpeg",
+        "classe_real": "O",
+        "classe_prevista": "E",
+        "confianca": 0.8096997737884521
+      },
+      {
+        "foto": "O/O_2.jpeg",
+        "classe_real": "O",
+        "classe_prevista": "C",
+        "confianca": 0.6213890314102173
+      },
+      {
+        "foto": "O/O_3.jpeg",
+        "classe_real": "O",
+        "classe_prevista": "O",
+        "confianca": 0.7411043643951416
+      },
+      {
+        "foto": "O/O_4.jpeg",
+        "classe_real": "O",
+        "classe_prevista": "O",
+        "confianca": 0.9422681331634521
+      },
+      {
+        "foto": "O/O_5.jpeg",
+        "classe_real": "O",
+        "classe_prevista": "E",
+        "confianca": 0.4790641665458679
+      },
+      {
+        "foto": "O/O_6.jpeg",
+        "classe_real": "O",
+        "classe_prevista": "E",
+        "confianca": 0.8422737121582031
+      },
+      {
+        "foto": "O/O_7.jpeg",
+        "classe_real": "O",
+        "classe_prevista": "E",
+        "confianca": 0.712520182132721
+      },
+      {
+        "foto": "O/O_8.jpeg",
+        "classe_real": "O",
+        "classe_prevista": "E",
+        "confianca": 0.6494045257568359
+      },
+      {
+        "foto": "O/O_9.jpeg",
+        "classe_real": "O",
+        "classe_prevista": "E",
+        "confianca": 0.5431923270225525
+      },
+      {
+        "foto": "P/P_1.jpeg",
+        "classe_real": "P",
+        "classe_prevista": "C",
+        "confianca": 0.8487529158592224
+      },
+      {
+        "foto": "P/P_10.jpeg",
+        "classe_real": "P",
+        "classe_prevista": "J",
+        "confianca": 0.5265865325927734
+      },
+      {
+        "foto": "P/P_2.jpeg",
+        "classe_real": "P",
+        "classe_prevista": "C",
+        "confianca": 0.86734539270401
+      },
+      {
+        "foto": "P/P_3.jpeg",
+        "classe_real": "P",
+        "classe_prevista": "W",
+        "confianca": 0.773628294467926
+      },
+      {
+        "foto": "P/P_4.jpeg",
+        "classe_real": "P",
+        "classe_prevista": "O",
+        "confianca": 0.8000664710998535
+      },
+      {
+        "foto": "P/P_5.jpeg",
+        "classe_real": "P",
+        "classe_prevista": "P",
+        "confianca": 0.6917984485626221
+      },
+      {
+        "foto": "P/P_6.jpeg",
+        "classe_real": "P",
+        "classe_prevista": "J",
+        "confianca": 0.4547630846500397
+      },
+      {
+        "foto": "P/P_7.jpeg",
+        "classe_real": "P",
+        "classe_prevista": "J",
+        "confianca": 0.4090692400932312
+      },
+      {
+        "foto": "P/P_8.jpeg",
+        "classe_real": "P",
+        "classe_prevista": "J",
+        "confianca": 0.3572950065135956
+      },
+      {
+        "foto": "P/P_9.jpeg",
+        "classe_real": "P",
+        "classe_prevista": "J",
+        "confianca": 0.33841702342033386
+      },
+      {
+        "foto": "Q/Q_1.jpeg",
+        "classe_real": "Q",
+        "classe_prevista": "C",
+        "confianca": 0.8147655725479126
+      },
+      {
+        "foto": "Q/Q_10.jpeg",
+        "classe_real": "Q",
+        "classe_prevista": "J",
+        "confianca": 0.9114009141921997
+      },
+      {
+        "foto": "Q/Q_2.jpeg",
+        "classe_real": "Q",
+        "classe_prevista": "C",
+        "confianca": 0.9194316267967224
+      },
+      {
+        "foto": "Q/Q_3.jpeg",
+        "classe_real": "Q",
+        "classe_prevista": "Q",
+        "confianca": 0.9528259038925171
+      },
+      {
+        "foto": "Q/Q_4.jpeg",
+        "classe_real": "Q",
+        "classe_prevista": "Q",
+        "confianca": 0.7904873490333557
+      },
+      {
+        "foto": "Q/Q_5.jpeg",
+        "classe_real": "Q",
+        "classe_prevista": "Q",
+        "confianca": 0.8744631409645081
+      },
+      {
+        "foto": "Q/Q_6.jpeg",
+        "classe_real": "Q",
+        "classe_prevista": "N",
+        "confianca": 0.3460834324359894
+      },
+      {
+        "foto": "Q/Q_7.jpeg",
+        "classe_real": "Q",
+        "classe_prevista": "J",
+        "confianca": 0.9086602926254272
+      },
+      {
+        "foto": "Q/Q_8.jpeg",
+        "classe_real": "Q",
+        "classe_prevista": "J",
+        "confianca": 0.7492080926895142
+      },
+      {
+        "foto": "Q/Q_9.jpeg",
+        "classe_real": "Q",
+        "classe_prevista": "J",
+        "confianca": 0.49622344970703125
+      },
+      {
+        "foto": "R/R_1.jpeg",
+        "classe_real": "R",
+        "classe_prevista": "K",
+        "confianca": 0.4535450041294098
+      },
+      {
+        "foto": "R/R_10.jpeg",
+        "classe_real": "R",
+        "classe_prevista": "I",
+        "confianca": 0.7262020111083984
+      },
+      {
+        "foto": "R/R_2.jpeg",
+        "classe_real": "R",
+        "classe_prevista": "W",
+        "confianca": 0.4948440492153168
+      },
+      {
+        "foto": "R/R_3.jpeg",
+        "classe_real": "R",
+        "classe_prevista": "W",
+        "confianca": 0.8913312554359436
+      },
+      {
+        "foto": "R/R_4.jpeg",
+        "classe_real": "R",
+        "classe_prevista": "B",
+        "confianca": 0.6485984921455383
+      },
+      {
+        "foto": "R/R_5.jpeg",
+        "classe_real": "R",
+        "classe_prevista": "X",
+        "confianca": 0.7619724273681641
+      },
+      {
+        "foto": "R/R_6.jpeg",
+        "classe_real": "R",
+        "classe_prevista": "I",
+        "confianca": 0.7541590929031372
+      },
+      {
+        "foto": "R/R_7.jpeg",
+        "classe_real": "R",
+        "classe_prevista": "I",
+        "confianca": 0.867352306842804
+      },
+      {
+        "foto": "R/R_8.jpeg",
+        "classe_real": "R",
+        "classe_prevista": "I",
+        "confianca": 0.5670689940452576
+      },
+      {
+        "foto": "R/R_9.jpeg",
+        "classe_real": "R",
+        "classe_prevista": "I",
+        "confianca": 0.8964855670928955
+      },
+      {
+        "foto": "S/S_1.jpeg",
+        "classe_real": "S",
+        "classe_prevista": "E",
+        "confianca": 0.9987170696258545
+      },
+      {
+        "foto": "S/S_10.jpeg",
+        "classe_real": "S",
+        "classe_prevista": "E",
+        "confianca": 0.9660164713859558
+      },
+      {
+        "foto": "S/S_2.jpeg",
+        "classe_real": "S",
+        "classe_prevista": "E",
+        "confianca": 0.9983996748924255
+      },
+      {
+        "foto": "S/S_3.jpeg",
+        "classe_real": "S",
+        "classe_prevista": "W",
+        "confianca": 0.8296477198600769
+      },
+      {
+        "foto": "S/S_4.jpeg",
+        "classe_real": "S",
+        "classe_prevista": "E",
+        "confianca": 0.9224063754081726
+      },
+      {
+        "foto": "S/S_5.jpeg",
+        "classe_real": "S",
+        "classe_prevista": "E",
+        "confianca": 0.9543650150299072
+      },
+      {
+        "foto": "S/S_6.jpeg",
+        "classe_real": "S",
+        "classe_prevista": "E",
+        "confianca": 0.8668383359909058
+      },
+      {
+        "foto": "S/S_7.jpeg",
+        "classe_real": "S",
+        "classe_prevista": "E",
+        "confianca": 0.7728793025016785
+      },
+      {
+        "foto": "S/S_8.jpeg",
+        "classe_real": "S",
+        "classe_prevista": "E",
+        "confianca": 0.4906664788722992
+      },
+      {
+        "foto": "S/S_9.jpeg",
+        "classe_real": "S",
+        "classe_prevista": "E",
+        "confianca": 0.6248573660850525
+      },
+      {
+        "foto": "T/T_1.jpeg",
+        "classe_real": "T",
+        "classe_prevista": "E",
+        "confianca": 0.7697153687477112
+      },
+      {
+        "foto": "T/T_10.jpeg",
+        "classe_real": "T",
+        "classe_prevista": "T",
+        "confianca": 0.9346678256988525
+      },
+      {
+        "foto": "T/T_2.jpeg",
+        "classe_real": "T",
+        "classe_prevista": "S",
+        "confianca": 0.9409899115562439
+      },
+      {
+        "foto": "T/T_3.jpeg",
+        "classe_real": "T",
+        "classe_prevista": "Y",
+        "confianca": 0.7040959596633911
+      },
+      {
+        "foto": "T/T_4.jpeg",
+        "classe_real": "T",
+        "classe_prevista": "N",
+        "confianca": 0.6483105421066284
+      },
+      {
+        "foto": "T/T_5.jpeg",
+        "classe_real": "T",
+        "classe_prevista": "E",
+        "confianca": 0.6607760787010193
+      },
+      {
+        "foto": "T/T_6.jpeg",
+        "classe_real": "T",
+        "classe_prevista": "T",
+        "confianca": 0.8480280041694641
+      },
+      {
+        "foto": "T/T_7.jpeg",
+        "classe_real": "T",
+        "classe_prevista": "T",
+        "confianca": 0.6786600947380066
+      },
+      {
+        "foto": "T/T_8.jpeg",
+        "classe_real": "T",
+        "classe_prevista": "T",
+        "confianca": 0.9258009195327759
+      },
+      {
+        "foto": "T/T_9.jpeg",
+        "classe_real": "T",
+        "classe_prevista": "T",
+        "confianca": 0.5353561043739319
+      },
+      {
+        "foto": "U/U_1.jpeg",
+        "classe_real": "U",
+        "classe_prevista": "B",
+        "confianca": 0.29823189973831177
+      },
+      {
+        "foto": "U/U_10.jpeg",
+        "classe_real": "U",
+        "classe_prevista": "E",
+        "confianca": 0.665324330329895
+      },
+      {
+        "foto": "U/U_2.jpeg",
+        "classe_real": "U",
+        "classe_prevista": "W",
+        "confianca": 0.5521507859230042
+      },
+      {
+        "foto": "U/U_3.jpeg",
+        "classe_real": "U",
+        "classe_prevista": "V",
+        "confianca": 0.8077136874198914
+      },
+      {
+        "foto": "U/U_4.jpeg",
+        "classe_real": "U",
+        "classe_prevista": "B",
+        "confianca": 0.5218048691749573
+      },
+      {
+        "foto": "U/U_5.jpeg",
+        "classe_real": "U",
+        "classe_prevista": "B",
+        "confianca": 0.4661845564842224
+      },
+      {
+        "foto": "U/U_6.jpeg",
+        "classe_real": "U",
+        "classe_prevista": "E",
+        "confianca": 0.5764542818069458
+      },
+      {
+        "foto": "U/U_7.jpeg",
+        "classe_real": "U",
+        "classe_prevista": "E",
+        "confianca": 0.6762956380844116
+      },
+      {
+        "foto": "U/U_8.jpeg",
+        "classe_real": "U",
+        "classe_prevista": "E",
+        "confianca": 0.5456494688987732
+      },
+      {
+        "foto": "U/U_9.jpeg",
+        "classe_real": "U",
+        "classe_prevista": "E",
+        "confianca": 0.7456488609313965
+      },
+      {
+        "foto": "V/V_1.jpeg",
+        "classe_real": "V",
+        "classe_prevista": "W",
+        "confianca": 0.7884308695793152
+      },
+      {
+        "foto": "V/V_10.jpeg",
+        "classe_real": "V",
+        "classe_prevista": "W",
+        "confianca": 0.5895963907241821
+      },
+      {
+        "foto": "V/V_2.jpeg",
+        "classe_real": "V",
+        "classe_prevista": "W",
+        "confianca": 0.995613694190979
+      },
+      {
+        "foto": "V/V_3.jpeg",
+        "classe_real": "V",
+        "classe_prevista": "W",
+        "confianca": 0.9968752861022949
+      },
+      {
+        "foto": "V/V_4.jpeg",
+        "classe_real": "V",
+        "classe_prevista": "V",
+        "confianca": 0.8982332348823547
+      },
+      {
+        "foto": "V/V_5.jpeg",
+        "classe_real": "V",
+        "classe_prevista": "V",
+        "confianca": 0.941543459892273
+      },
+      {
+        "foto": "V/V_6.jpeg",
+        "classe_real": "V",
+        "classe_prevista": "V",
+        "confianca": 0.5085960626602173
+      },
+      {
+        "foto": "V/V_7.jpeg",
+        "classe_real": "V",
+        "classe_prevista": "K",
+        "confianca": 0.40511611104011536
+      },
+      {
+        "foto": "V/V_8.jpeg",
+        "classe_real": "V",
+        "classe_prevista": "K",
+        "confianca": 0.6160053014755249
+      },
+      {
+        "foto": "V/V_9.jpeg",
+        "classe_real": "V",
+        "classe_prevista": "V",
+        "confianca": 0.7148985266685486
+      },
+      {
+        "foto": "W/W_1.jpeg",
+        "classe_real": "W",
+        "classe_prevista": "W",
+        "confianca": 0.9978784322738647
+      },
+      {
+        "foto": "W/W_10.jpeg",
+        "classe_real": "W",
+        "classe_prevista": "W",
+        "confianca": 0.9965658783912659
+      },
+      {
+        "foto": "W/W_2.jpeg",
+        "classe_real": "W",
+        "classe_prevista": "W",
+        "confianca": 0.9997596144676208
+      },
+      {
+        "foto": "W/W_3.jpeg",
+        "classe_real": "W",
+        "classe_prevista": "W",
+        "confianca": 0.9947891235351562
+      },
+      {
+        "foto": "W/W_4.jpeg",
+        "classe_real": "W",
+        "classe_prevista": "W",
+        "confianca": 0.9706994295120239
+      },
+      {
+        "foto": "W/W_5.jpeg",
+        "classe_real": "W",
+        "classe_prevista": "W",
+        "confianca": 0.9013656377792358
+      },
+      {
+        "foto": "W/W_6.jpeg",
+        "classe_real": "W",
+        "classe_prevista": "W",
+        "confianca": 0.997992992401123
+      },
+      {
+        "foto": "W/W_7.jpeg",
+        "classe_real": "W",
+        "classe_prevista": "W",
+        "confianca": 0.9984638690948486
+      },
+      {
+        "foto": "W/W_8.jpeg",
+        "classe_real": "W",
+        "classe_prevista": "W",
+        "confianca": 0.9997463822364807
+      },
+      {
+        "foto": "W/W_9.jpeg",
+        "classe_real": "W",
+        "classe_prevista": "W",
+        "confianca": 0.9950483441352844
+      },
+      {
+        "foto": "X/X_1.jpeg",
+        "classe_real": "X",
+        "classe_prevista": "X",
+        "confianca": 0.589992105960846
+      },
+      {
+        "foto": "X/X_10.jpeg",
+        "classe_real": "X",
+        "classe_prevista": "I",
+        "confianca": 0.9861477017402649
+      },
+      {
+        "foto": "X/X_2.jpeg",
+        "classe_real": "X",
+        "classe_prevista": "V",
+        "confianca": 0.24161037802696228
+      },
+      {
+        "foto": "X/X_3.jpeg",
+        "classe_real": "X",
+        "classe_prevista": "V",
+        "confianca": 0.3374355733394623
+      },
+      {
+        "foto": "X/X_4.jpeg",
+        "classe_real": "X",
+        "classe_prevista": "X",
+        "confianca": 0.5751118063926697
+      },
+      {
+        "foto": "X/X_5.jpeg",
+        "classe_real": "X",
+        "classe_prevista": "X",
+        "confianca": 0.7546876072883606
+      },
+      {
+        "foto": "X/X_6.jpeg",
+        "classe_real": "X",
+        "classe_prevista": "E",
+        "confianca": 0.458681583404541
+      },
+      {
+        "foto": "X/X_7.jpeg",
+        "classe_real": "X",
+        "classe_prevista": "I",
+        "confianca": 0.6195675134658813
+      },
+      {
+        "foto": "X/X_8.jpeg",
+        "classe_real": "X",
+        "classe_prevista": "E",
+        "confianca": 0.7018576860427856
+      },
+      {
+        "foto": "X/X_9.jpeg",
+        "classe_real": "X",
+        "classe_prevista": "E",
+        "confianca": 0.7267407178878784
+      },
+      {
+        "foto": "Y/Y_1.jpeg",
+        "classe_real": "Y",
+        "classe_prevista": "W",
+        "confianca": 0.9986217021942139
+      },
+      {
+        "foto": "Y/Y_10.jpeg",
+        "classe_real": "Y",
+        "classe_prevista": "Y",
+        "confianca": 0.9153213500976562
+      },
+      {
+        "foto": "Y/Y_2.jpeg",
+        "classe_real": "Y",
+        "classe_prevista": "W",
+        "confianca": 0.9043565392494202
+      },
+      {
+        "foto": "Y/Y_3.jpeg",
+        "classe_real": "Y",
+        "classe_prevista": "W",
+        "confianca": 0.5520135760307312
+      },
+      {
+        "foto": "Y/Y_4.jpeg",
+        "classe_real": "Y",
+        "classe_prevista": "Y",
+        "confianca": 0.9907551407814026
+      },
+      {
+        "foto": "Y/Y_5.jpeg",
+        "classe_real": "Y",
+        "classe_prevista": "Y",
+        "confianca": 0.9862089157104492
+      },
+      {
+        "foto": "Y/Y_6.jpeg",
+        "classe_real": "Y",
+        "classe_prevista": "Y",
+        "confianca": 0.9421001672744751
+      },
+      {
+        "foto": "Y/Y_7.jpeg",
+        "classe_real": "Y",
+        "classe_prevista": "Y",
+        "confianca": 0.7365671992301941
+      },
+      {
+        "foto": "Y/Y_8.jpeg",
+        "classe_real": "Y",
+        "classe_prevista": "Y",
+        "confianca": 0.48352447152137756
+      },
+      {
+        "foto": "Y/Y_9.jpeg",
+        "classe_real": "Y",
+        "classe_prevista": "Y",
+        "confianca": 0.9725326895713806
+      },
+      {
+        "foto": "Z/Z_1.jpeg",
+        "classe_real": "Z",
+        "classe_prevista": "Y",
+        "confianca": 0.7775858640670776
+      },
+      {
+        "foto": "Z/Z_10.jpeg",
+        "classe_real": "Z",
+        "classe_prevista": "I",
+        "confianca": 0.8970828056335449
+      },
+      {
+        "foto": "Z/Z_2.jpeg",
+        "classe_real": "Z",
+        "classe_prevista": "V",
+        "confianca": 0.4382118582725525
+      },
+      {
+        "foto": "Z/Z_3.jpeg",
+        "classe_real": "Z",
+        "classe_prevista": "W",
+        "confianca": 0.9805907607078552
+      },
+      {
+        "foto": "Z/Z_4.jpeg",
+        "classe_real": "Z",
+        "classe_prevista": "Y",
+        "confianca": 0.9359655380249023
+      },
+      {
+        "foto": "Z/Z_5.jpeg",
+        "classe_real": "Z",
+        "classe_prevista": "V",
+        "confianca": 0.5764284133911133
+      },
+      {
+        "foto": "Z/Z_6.jpeg",
+        "classe_real": "Z",
+        "classe_prevista": "I",
+        "confianca": 0.7346321940422058
+      },
+      {
+        "foto": "Z/Z_7.jpeg",
+        "classe_real": "Z",
+        "classe_prevista": "I",
+        "confianca": 0.8036303520202637
+      },
+      {
+        "foto": "Z/Z_8.jpeg",
+        "classe_real": "Z",
+        "classe_prevista": "I",
+        "confianca": 0.802222490310669
+      },
+      {
+        "foto": "Z/Z_9.jpeg",
+        "classe_real": "Z",
+        "classe_prevista": "I",
+        "confianca": 0.7138662934303284
+      },
+      {
+        "foto": "del/del_1.jpeg",
+        "classe_real": "del",
+        "classe_prevista": "del",
+        "confianca": 0.8445476293563843
+      },
+      {
+        "foto": "del/del_10.jpeg",
+        "classe_real": "del",
+        "classe_prevista": "del",
+        "confianca": 0.7194494605064392
+      },
+      {
+        "foto": "del/del_2.jpeg",
+        "classe_real": "del",
+        "classe_prevista": "del",
+        "confianca": 0.9930642247200012
+      },
+      {
+        "foto": "del/del_3.jpeg",
+        "classe_real": "del",
+        "classe_prevista": "del",
+        "confianca": 0.6855955123901367
+      },
+      {
+        "foto": "del/del_4.jpeg",
+        "classe_real": "del",
+        "classe_prevista": "N",
+        "confianca": 0.3849741220474243
+      },
+      {
+        "foto": "del/del_5.jpeg",
+        "classe_real": "del",
+        "classe_prevista": "del",
+        "confianca": 0.9934666752815247
+      },
+      {
+        "foto": "del/del_6.jpeg",
+        "classe_real": "del",
+        "classe_prevista": "del",
+        "confianca": 0.7192535400390625
+      },
+      {
+        "foto": "del/del_7.jpeg",
+        "classe_real": "del",
+        "classe_prevista": "del",
+        "confianca": 0.7548012733459473
+      },
+      {
+        "foto": "del/del_8.jpeg",
+        "classe_real": "del",
+        "classe_prevista": "del",
+        "confianca": 0.7949649691581726
+      },
+      {
+        "foto": "del/del_9.jpeg",
+        "classe_real": "del",
+        "classe_prevista": "del",
+        "confianca": 0.7069888710975647
+      },
+      {
+        "foto": "nothing/nothing_1.jpeg",
+        "classe_real": "nothing",
+        "classe_prevista": "Z",
+        "confianca": 0.5031741857528687
+      },
+      {
+        "foto": "nothing/nothing_10.jpeg",
+        "classe_real": "nothing",
+        "classe_prevista": "A",
+        "confianca": 0.20343610644340515
+      },
+      {
+        "foto": "nothing/nothing_2.jpeg",
+        "classe_real": "nothing",
+        "classe_prevista": "W",
+        "confianca": 0.3140617311000824
+      },
+      {
+        "foto": "nothing/nothing_3.jpeg",
+        "classe_real": "nothing",
+        "classe_prevista": "del",
+        "confianca": 0.2867065966129303
+      },
+      {
+        "foto": "nothing/nothing_4.jpeg",
+        "classe_real": "nothing",
+        "classe_prevista": "M",
+        "confianca": 0.763891339302063
+      },
+      {
+        "foto": "nothing/nothing_5.jpeg",
+        "classe_real": "nothing",
+        "classe_prevista": "T",
+        "confianca": 0.28350043296813965
+      },
+      {
+        "foto": "nothing/nothing_6.jpeg",
+        "classe_real": "nothing",
+        "classe_prevista": "M",
+        "confianca": 0.18745768070220947
+      },
+      {
+        "foto": "nothing/nothing_7.jpeg",
+        "classe_real": "nothing",
+        "classe_prevista": "A",
+        "confianca": 0.21574918925762177
+      },
+      {
+        "foto": "nothing/nothing_8.jpeg",
+        "classe_real": "nothing",
+        "classe_prevista": "del",
+        "confianca": 0.19443050026893616
+      },
+      {
+        "foto": "nothing/nothing_9.jpeg",
+        "classe_real": "nothing",
+        "classe_prevista": "A",
+        "confianca": 0.28457170724868774
+      },
+      {
+        "foto": "space/space_1.jpeg",
+        "classe_real": "space",
+        "classe_prevista": "E",
+        "confianca": 0.4921306371688843
+      },
+      {
+        "foto": "space/space_10.jpeg",
+        "classe_real": "space",
+        "classe_prevista": "X",
+        "confianca": 0.5241494178771973
+      },
+      {
+        "foto": "space/space_2.jpeg",
+        "classe_real": "space",
+        "classe_prevista": "space",
+        "confianca": 0.821204423904419
+      },
+      {
+        "foto": "space/space_3.jpeg",
+        "classe_real": "space",
+        "classe_prevista": "Y",
+        "confianca": 0.9019794464111328
+      },
+      {
+        "foto": "space/space_4.jpeg",
+        "classe_real": "space",
+        "classe_prevista": "N",
+        "confianca": 0.40846166014671326
+      },
+      {
+        "foto": "space/space_5.jpeg",
+        "classe_real": "space",
+        "classe_prevista": "X",
+        "confianca": 0.532118022441864
+      },
+      {
+        "foto": "space/space_6.jpeg",
+        "classe_real": "space",
+        "classe_prevista": "X",
+        "confianca": 0.41008225083351135
+      },
+      {
+        "foto": "space/space_7.jpeg",
+        "classe_real": "space",
+        "classe_prevista": "Z",
+        "confianca": 0.8409562706947327
+      },
+      {
+        "foto": "space/space_8.jpeg",
+        "classe_real": "space",
+        "classe_prevista": "Z",
+        "confianca": 0.6347556710243225
+      },
+      {
+        "foto": "space/space_9.jpeg",
+        "classe_real": "space",
+        "classe_prevista": "Z",
+        "confianca": 0.5788237452507019
+      }
+    ],
+    "com_aumento": [
+      {
+        "foto": "A/A_1.jpeg",
+        "classe_real": "A",
+        "classe_prevista": "S",
+        "confianca": 0.4800092577934265
+      },
+      {
+        "foto": "A/A_10.jpeg",
+        "classe_real": "A",
+        "classe_prevista": "S",
+        "confianca": 0.8163384199142456
+      },
+      {
+        "foto": "A/A_2.jpeg",
+        "classe_real": "A",
+        "classe_prevista": "S",
+        "confianca": 0.3628544211387634
+      },
+      {
+        "foto": "A/A_3.jpeg",
+        "classe_real": "A",
+        "classe_prevista": "W",
+        "confianca": 0.8717297315597534
+      },
+      {
+        "foto": "A/A_4.jpeg",
+        "classe_real": "A",
+        "classe_prevista": "E",
+        "confianca": 0.517021119594574
+      },
+      {
+        "foto": "A/A_5.jpeg",
+        "classe_real": "A",
+        "classe_prevista": "E",
+        "confianca": 0.6343451142311096
+      },
+      {
+        "foto": "A/A_6.jpeg",
+        "classe_real": "A",
+        "classe_prevista": "T",
+        "confianca": 0.48866215348243713
+      },
+      {
+        "foto": "A/A_7.jpeg",
+        "classe_real": "A",
+        "classe_prevista": "S",
+        "confianca": 0.6435732841491699
+      },
+      {
+        "foto": "A/A_8.jpeg",
+        "classe_real": "A",
+        "classe_prevista": "S",
+        "confianca": 0.6305468678474426
+      },
+      {
+        "foto": "A/A_9.jpeg",
+        "classe_real": "A",
+        "classe_prevista": "S",
+        "confianca": 0.4878154397010803
+      },
+      {
+        "foto": "B/B_1.jpeg",
+        "classe_real": "B",
+        "classe_prevista": "B",
+        "confianca": 0.6579950451850891
+      },
+      {
+        "foto": "B/B_10.jpeg",
+        "classe_real": "B",
+        "classe_prevista": "E",
+        "confianca": 0.7897599935531616
+      },
+      {
+        "foto": "B/B_2.jpeg",
+        "classe_real": "B",
+        "classe_prevista": "B",
+        "confianca": 0.8774098753929138
+      },
+      {
+        "foto": "B/B_3.jpeg",
+        "classe_real": "B",
+        "classe_prevista": "B",
+        "confianca": 0.3552521765232086
+      },
+      {
+        "foto": "B/B_4.jpeg",
+        "classe_real": "B",
+        "classe_prevista": "B",
+        "confianca": 0.9900681972503662
+      },
+      {
+        "foto": "B/B_5.jpeg",
+        "classe_real": "B",
+        "classe_prevista": "B",
+        "confianca": 0.9941189289093018
+      },
+      {
+        "foto": "B/B_6.jpeg",
+        "classe_real": "B",
+        "classe_prevista": "E",
+        "confianca": 0.8155117034912109
+      },
+      {
+        "foto": "B/B_7.jpeg",
+        "classe_real": "B",
+        "classe_prevista": "E",
+        "confianca": 0.9524732232093811
+      },
+      {
+        "foto": "B/B_8.jpeg",
+        "classe_real": "B",
+        "classe_prevista": "E",
+        "confianca": 0.9576257467269897
+      },
+      {
+        "foto": "B/B_9.jpeg",
+        "classe_real": "B",
+        "classe_prevista": "E",
+        "confianca": 0.8766698837280273
+      },
+      {
+        "foto": "C/C_1.jpeg",
+        "classe_real": "C",
+        "classe_prevista": "O",
+        "confianca": 0.618156909942627
+      },
+      {
+        "foto": "C/C_10.jpeg",
+        "classe_real": "C",
+        "classe_prevista": "I",
+        "confianca": 0.2962212562561035
+      },
+      {
+        "foto": "C/C_2.jpeg",
+        "classe_real": "C",
+        "classe_prevista": "O",
+        "confianca": 0.5030864477157593
+      },
+      {
+        "foto": "C/C_3.jpeg",
+        "classe_real": "C",
+        "classe_prevista": "O",
+        "confianca": 0.7107824683189392
+      },
+      {
+        "foto": "C/C_4.jpeg",
+        "classe_real": "C",
+        "classe_prevista": "O",
+        "confianca": 0.5185413360595703
+      },
+      {
+        "foto": "C/C_5.jpeg",
+        "classe_real": "C",
+        "classe_prevista": "B",
+        "confianca": 0.2795771658420563
+      },
+      {
+        "foto": "C/C_6.jpeg",
+        "classe_real": "C",
+        "classe_prevista": "J",
+        "confianca": 0.3154027462005615
+      },
+      {
+        "foto": "C/C_7.jpeg",
+        "classe_real": "C",
+        "classe_prevista": "E",
+        "confianca": 0.32222211360931396
+      },
+      {
+        "foto": "C/C_8.jpeg",
+        "classe_real": "C",
+        "classe_prevista": "E",
+        "confianca": 0.44253823161125183
+      },
+      {
+        "foto": "C/C_9.jpeg",
+        "classe_real": "C",
+        "classe_prevista": "H",
+        "confianca": 0.21581734716892242
+      },
+      {
+        "foto": "D/D_1.jpeg",
+        "classe_real": "D",
+        "classe_prevista": "V",
+        "confianca": 0.9492942690849304
+      },
+      {
+        "foto": "D/D_10.jpeg",
+        "classe_real": "D",
+        "classe_prevista": "I",
+        "confianca": 0.9608543515205383
+      },
+      {
+        "foto": "D/D_2.jpeg",
+        "classe_real": "D",
+        "classe_prevista": "V",
+        "confianca": 0.8845756649971008
+      },
+      {
+        "foto": "D/D_3.jpeg",
+        "classe_real": "D",
+        "classe_prevista": "V",
+        "confianca": 0.5142454504966736
+      },
+      {
+        "foto": "D/D_4.jpeg",
+        "classe_real": "D",
+        "classe_prevista": "V",
+        "confianca": 0.915658175945282
+      },
+      {
+        "foto": "D/D_5.jpeg",
+        "classe_real": "D",
+        "classe_prevista": "V",
+        "confianca": 0.9656489491462708
+      },
+      {
+        "foto": "D/D_6.jpeg",
+        "classe_real": "D",
+        "classe_prevista": "I",
+        "confianca": 0.8377328515052795
+      },
+      {
+        "foto": "D/D_7.jpeg",
+        "classe_real": "D",
+        "classe_prevista": "I",
+        "confianca": 0.8157732486724854
+      },
+      {
+        "foto": "D/D_8.jpeg",
+        "classe_real": "D",
+        "classe_prevista": "I",
+        "confianca": 0.9722117781639099
+      },
+      {
+        "foto": "D/D_9.jpeg",
+        "classe_real": "D",
+        "classe_prevista": "I",
+        "confianca": 0.9667655229568481
+      },
+      {
+        "foto": "E/E_1.jpeg",
+        "classe_real": "E",
+        "classe_prevista": "E",
+        "confianca": 0.9929147958755493
+      },
+      {
+        "foto": "E/E_10.jpeg",
+        "classe_real": "E",
+        "classe_prevista": "S",
+        "confianca": 0.6247603297233582
+      },
+      {
+        "foto": "E/E_2.jpeg",
+        "classe_real": "E",
+        "classe_prevista": "E",
+        "confianca": 0.9980851411819458
+      },
+      {
+        "foto": "E/E_3.jpeg",
+        "classe_real": "E",
+        "classe_prevista": "E",
+        "confianca": 0.977070689201355
+      },
+      {
+        "foto": "E/E_4.jpeg",
+        "classe_real": "E",
+        "classe_prevista": "E",
+        "confianca": 0.9876118302345276
+      },
+      {
+        "foto": "E/E_5.jpeg",
+        "classe_real": "E",
+        "classe_prevista": "E",
+        "confianca": 0.9193334579467773
+      },
+      {
+        "foto": "E/E_6.jpeg",
+        "classe_real": "E",
+        "classe_prevista": "E",
+        "confianca": 0.9079579710960388
+      },
+      {
+        "foto": "E/E_7.jpeg",
+        "classe_real": "E",
+        "classe_prevista": "E",
+        "confianca": 0.740073561668396
+      },
+      {
+        "foto": "E/E_8.jpeg",
+        "classe_real": "E",
+        "classe_prevista": "E",
+        "confianca": 0.8819421529769897
+      },
+      {
+        "foto": "E/E_9.jpeg",
+        "classe_real": "E",
+        "classe_prevista": "E",
+        "confianca": 0.9213430285453796
+      },
+      {
+        "foto": "F/F_1.jpeg",
+        "classe_real": "F",
+        "classe_prevista": "W",
+        "confianca": 0.9996150732040405
+      },
+      {
+        "foto": "F/F_10.jpeg",
+        "classe_real": "F",
+        "classe_prevista": "F",
+        "confianca": 0.978789746761322
+      },
+      {
+        "foto": "F/F_2.jpeg",
+        "classe_real": "F",
+        "classe_prevista": "W",
+        "confianca": 0.9996150732040405
+      },
+      {
+        "foto": "F/F_3.jpeg",
+        "classe_real": "F",
+        "classe_prevista": "W",
+        "confianca": 0.9883437156677246
+      },
+      {
+        "foto": "F/F_4.jpeg",
+        "classe_real": "F",
+        "classe_prevista": "W",
+        "confianca": 0.5082286596298218
+      },
+      {
+        "foto": "F/F_5.jpeg",
+        "classe_real": "F",
+        "classe_prevista": "V",
+        "confianca": 0.5796385407447815
+      },
+      {
+        "foto": "F/F_6.jpeg",
+        "classe_real": "F",
+        "classe_prevista": "F",
+        "confianca": 0.5504769682884216
+      },
+      {
+        "foto": "F/F_7.jpeg",
+        "classe_real": "F",
+        "classe_prevista": "F",
+        "confianca": 0.9854452013969421
+      },
+      {
+        "foto": "F/F_8.jpeg",
+        "classe_real": "F",
+        "classe_prevista": "F",
+        "confianca": 0.9868794083595276
+      },
+      {
+        "foto": "F/F_9.jpeg",
+        "classe_real": "F",
+        "classe_prevista": "F",
+        "confianca": 0.9792810678482056
+      },
+      {
+        "foto": "G/G_1.jpeg",
+        "classe_real": "G",
+        "classe_prevista": "J",
+        "confianca": 0.5505293011665344
+      },
+      {
+        "foto": "G/G_10.jpeg",
+        "classe_real": "G",
+        "classe_prevista": "Z",
+        "confianca": 0.5730253458023071
+      },
+      {
+        "foto": "G/G_2.jpeg",
+        "classe_real": "G",
+        "classe_prevista": "J",
+        "confianca": 0.5276944637298584
+      },
+      {
+        "foto": "G/G_3.jpeg",
+        "classe_real": "G",
+        "classe_prevista": "J",
+        "confianca": 0.3589946925640106
+      },
+      {
+        "foto": "G/G_4.jpeg",
+        "classe_real": "G",
+        "classe_prevista": "N",
+        "confianca": 0.5767496824264526
+      },
+      {
+        "foto": "G/G_5.jpeg",
+        "classe_real": "G",
+        "classe_prevista": "Z",
+        "confianca": 0.6680513024330139
+      },
+      {
+        "foto": "G/G_6.jpeg",
+        "classe_real": "G",
+        "classe_prevista": "Z",
+        "confianca": 0.47046250104904175
+      },
+      {
+        "foto": "G/G_7.jpeg",
+        "classe_real": "G",
+        "classe_prevista": "Z",
+        "confianca": 0.6807458996772766
+      },
+      {
+        "foto": "G/G_8.jpeg",
+        "classe_real": "G",
+        "classe_prevista": "G",
+        "confianca": 0.6510584354400635
+      },
+      {
+        "foto": "G/G_9.jpeg",
+        "classe_real": "G",
+        "classe_prevista": "Z",
+        "confianca": 0.5747342705726624
+      },
+      {
+        "foto": "H/H_1.jpeg",
+        "classe_real": "H",
+        "classe_prevista": "J",
+        "confianca": 0.5505293011665344
+      },
+      {
+        "foto": "H/H_10.jpeg",
+        "classe_real": "H",
+        "classe_prevista": "H",
+        "confianca": 0.5584246516227722
+      },
+      {
+        "foto": "H/H_2.jpeg",
+        "classe_real": "H",
+        "classe_prevista": "J",
+        "confianca": 0.5276944637298584
+      },
+      {
+        "foto": "H/H_3.jpeg",
+        "classe_real": "H",
+        "classe_prevista": "J",
+        "confianca": 0.3589946925640106
+      },
+      {
+        "foto": "H/H_4.jpeg",
+        "classe_real": "H",
+        "classe_prevista": "N",
+        "confianca": 0.5767496824264526
+      },
+      {
+        "foto": "H/H_5.jpeg",
+        "classe_real": "H",
+        "classe_prevista": "Z",
+        "confianca": 0.6680513024330139
+      },
+      {
+        "foto": "H/H_6.jpeg",
+        "classe_real": "H",
+        "classe_prevista": "K",
+        "confianca": 0.4830866754055023
+      },
+      {
+        "foto": "H/H_7.jpeg",
+        "classe_real": "H",
+        "classe_prevista": "K",
+        "confianca": 0.48292121291160583
+      },
+      {
+        "foto": "H/H_8.jpeg",
+        "classe_real": "H",
+        "classe_prevista": "K",
+        "confianca": 0.5414319634437561
+      },
+      {
+        "foto": "H/H_9.jpeg",
+        "classe_real": "H",
+        "classe_prevista": "H",
+        "confianca": 0.5257423520088196
+      },
+      {
+        "foto": "I/I_1.jpeg",
+        "classe_real": "I",
+        "classe_prevista": "W",
+        "confianca": 0.6547943353652954
+      },
+      {
+        "foto": "I/I_10.jpeg",
+        "classe_real": "I",
+        "classe_prevista": "Z",
+        "confianca": 0.5117396116256714
+      },
+      {
+        "foto": "I/I_2.jpeg",
+        "classe_real": "I",
+        "classe_prevista": "E",
+        "confianca": 0.4865807890892029
+      },
+      {
+        "foto": "I/I_3.jpeg",
+        "classe_real": "I",
+        "classe_prevista": "L",
+        "confianca": 0.32594284415245056
+      },
+      {
+        "foto": "I/I_4.jpeg",
+        "classe_real": "I",
+        "classe_prevista": "N",
+        "confianca": 0.2606442868709564
+      },
+      {
+        "foto": "I/I_5.jpeg",
+        "classe_real": "I",
+        "classe_prevista": "E",
+        "confianca": 0.4160864055156708
+      },
+      {
+        "foto": "I/I_6.jpeg",
+        "classe_real": "I",
+        "classe_prevista": "Z",
+        "confianca": 0.5308958292007446
+      },
+      {
+        "foto": "I/I_7.jpeg",
+        "classe_real": "I",
+        "classe_prevista": "Z",
+        "confianca": 0.6595664024353027
+      },
+      {
+        "foto": "I/I_8.jpeg",
+        "classe_real": "I",
+        "classe_prevista": "Z",
+        "confianca": 0.48472023010253906
+      },
+      {
+        "foto": "I/I_9.jpeg",
+        "classe_real": "I",
+        "classe_prevista": "Z",
+        "confianca": 0.4289746582508087
+      },
+      {
+        "foto": "J/J_1.jpeg",
+        "classe_real": "J",
+        "classe_prevista": "E",
+        "confianca": 0.6683433055877686
+      },
+      {
+        "foto": "J/J_10.jpeg",
+        "classe_real": "J",
+        "classe_prevista": "J",
+        "confianca": 0.6062919497489929
+      },
+      {
+        "foto": "J/J_2.jpeg",
+        "classe_real": "J",
+        "classe_prevista": "E",
+        "confianca": 0.6075535416603088
+      },
+      {
+        "foto": "J/J_3.jpeg",
+        "classe_real": "J",
+        "classe_prevista": "W",
+        "confianca": 0.22894157469272614
+      },
+      {
+        "foto": "J/J_4.jpeg",
+        "classe_real": "J",
+        "classe_prevista": "E",
+        "confianca": 0.4955892860889435
+      },
+      {
+        "foto": "J/J_5.jpeg",
+        "classe_real": "J",
+        "classe_prevista": "Z",
+        "confianca": 0.4538571834564209
+      },
+      {
+        "foto": "J/J_6.jpeg",
+        "classe_real": "J",
+        "classe_prevista": "J",
+        "confianca": 0.8000882267951965
+      },
+      {
+        "foto": "J/J_7.jpeg",
+        "classe_real": "J",
+        "classe_prevista": "J",
+        "confianca": 0.5377352833747864
+      },
+      {
+        "foto": "J/J_8.jpeg",
+        "classe_real": "J",
+        "classe_prevista": "J",
+        "confianca": 0.4613373577594757
+      },
+      {
+        "foto": "J/J_9.jpeg",
+        "classe_real": "J",
+        "classe_prevista": "J",
+        "confianca": 0.5064504146575928
+      },
+      {
+        "foto": "K/K_1.jpeg",
+        "classe_real": "K",
+        "classe_prevista": "W",
+        "confianca": 0.997054934501648
+      },
+      {
+        "foto": "K/K_10.jpeg",
+        "classe_real": "K",
+        "classe_prevista": "K",
+        "confianca": 0.8769159913063049
+      },
+      {
+        "foto": "K/K_2.jpeg",
+        "classe_real": "K",
+        "classe_prevista": "W",
+        "confianca": 0.9762288928031921
+      },
+      {
+        "foto": "K/K_3.jpeg",
+        "classe_real": "K",
+        "classe_prevista": "W",
+        "confianca": 0.6042072772979736
+      },
+      {
+        "foto": "K/K_4.jpeg",
+        "classe_real": "K",
+        "classe_prevista": "V",
+        "confianca": 0.30919456481933594
+      },
+      {
+        "foto": "K/K_5.jpeg",
+        "classe_real": "K",
+        "classe_prevista": "V",
+        "confianca": 0.5496008992195129
+      },
+      {
+        "foto": "K/K_6.jpeg",
+        "classe_real": "K",
+        "classe_prevista": "K",
+        "confianca": 0.8433030843734741
+      },
+      {
+        "foto": "K/K_7.jpeg",
+        "classe_real": "K",
+        "classe_prevista": "K",
+        "confianca": 0.8576951622962952
+      },
+      {
+        "foto": "K/K_8.jpeg",
+        "classe_real": "K",
+        "classe_prevista": "K",
+        "confianca": 0.5107001066207886
+      },
+      {
+        "foto": "K/K_9.jpeg",
+        "classe_real": "K",
+        "classe_prevista": "K",
+        "confianca": 0.8994059562683105
+      },
+      {
+        "foto": "L/L_1.jpeg",
+        "classe_real": "L",
+        "classe_prevista": "W",
+        "confianca": 0.61736661195755
+      },
+      {
+        "foto": "L/L_10.jpeg",
+        "classe_real": "L",
+        "classe_prevista": "K",
+        "confianca": 0.807717502117157
+      },
+      {
+        "foto": "L/L_2.jpeg",
+        "classe_real": "L",
+        "classe_prevista": "V",
+        "confianca": 0.32280027866363525
+      },
+      {
+        "foto": "L/L_3.jpeg",
+        "classe_real": "L",
+        "classe_prevista": "Y",
+        "confianca": 0.36920303106307983
+      },
+      {
+        "foto": "L/L_4.jpeg",
+        "classe_real": "L",
+        "classe_prevista": "Y",
+        "confianca": 0.47276297211647034
+      },
+      {
+        "foto": "L/L_5.jpeg",
+        "classe_real": "L",
+        "classe_prevista": "V",
+        "confianca": 0.912883996963501
+      },
+      {
+        "foto": "L/L_6.jpeg",
+        "classe_real": "L",
+        "classe_prevista": "K",
+        "confianca": 0.7781351804733276
+      },
+      {
+        "foto": "L/L_7.jpeg",
+        "classe_real": "L",
+        "classe_prevista": "L",
+        "confianca": 0.6877683997154236
+      },
+      {
+        "foto": "L/L_8.jpeg",
+        "classe_real": "L",
+        "classe_prevista": "I",
+        "confianca": 0.44323086738586426
+      },
+      {
+        "foto": "L/L_9.jpeg",
+        "classe_real": "L",
+        "classe_prevista": "L",
+        "confianca": 0.5263197422027588
+      },
+      {
+        "foto": "M/M_!.jpeg",
+        "classe_real": "M",
+        "classe_prevista": "W",
+        "confianca": 0.8289631605148315
+      },
+      {
+        "foto": "M/M_10.jpeg",
+        "classe_real": "M",
+        "classe_prevista": "M",
+        "confianca": 0.2697192132472992
+      },
+      {
+        "foto": "M/M_2.jpeg",
+        "classe_real": "M",
+        "classe_prevista": "W",
+        "confianca": 0.5996764302253723
+      },
+      {
+        "foto": "M/M_3.jpeg",
+        "classe_real": "M",
+        "classe_prevista": "E",
+        "confianca": 0.7251927256584167
+      },
+      {
+        "foto": "M/M_4.jpeg",
+        "classe_real": "M",
+        "classe_prevista": "E",
+        "confianca": 0.6837334036827087
+      },
+      {
+        "foto": "M/M_5.jpeg",
+        "classe_real": "M",
+        "classe_prevista": "T",
+        "confianca": 0.46633419394493103
+      },
+      {
+        "foto": "M/M_6.jpeg",
+        "classe_real": "M",
+        "classe_prevista": "M",
+        "confianca": 0.6010882258415222
+      },
+      {
+        "foto": "M/M_7.jpeg",
+        "classe_real": "M",
+        "classe_prevista": "M",
+        "confianca": 0.667330801486969
+      },
+      {
+        "foto": "M/M_8.jpeg",
+        "classe_real": "M",
+        "classe_prevista": "M",
+        "confianca": 0.4545324444770813
+      },
+      {
+        "foto": "M/M_9.jpeg",
+        "classe_real": "M",
+        "classe_prevista": "M",
+        "confianca": 0.6022235751152039
+      },
+      {
+        "foto": "N/N_1.jpeg",
+        "classe_real": "N",
+        "classe_prevista": "E",
+        "confianca": 0.5666207075119019
+      },
+      {
+        "foto": "N/N_10.jpeg",
+        "classe_real": "N",
+        "classe_prevista": "O",
+        "confianca": 0.47699567675590515
+      },
+      {
+        "foto": "N/N_2.jpeg",
+        "classe_real": "N",
+        "classe_prevista": "E",
+        "confianca": 0.7051370739936829
+      },
+      {
+        "foto": "N/N_3.jpeg",
+        "classe_real": "N",
+        "classe_prevista": "W",
+        "confianca": 0.8783539533615112
+      },
+      {
+        "foto": "N/N_4.jpeg",
+        "classe_real": "N",
+        "classe_prevista": "N",
+        "confianca": 0.6501010656356812
+      },
+      {
+        "foto": "N/N_5.jpeg",
+        "classe_real": "N",
+        "classe_prevista": "E",
+        "confianca": 0.7842106223106384
+      },
+      {
+        "foto": "N/N_6.jpeg",
+        "classe_real": "N",
+        "classe_prevista": "M",
+        "confianca": 0.30279994010925293
+      },
+      {
+        "foto": "N/N_7.jpeg",
+        "classe_real": "N",
+        "classe_prevista": "N",
+        "confianca": 0.5051042437553406
+      },
+      {
+        "foto": "N/N_8.jpeg",
+        "classe_real": "N",
+        "classe_prevista": "N",
+        "confianca": 0.33151376247406006
+      },
+      {
+        "foto": "N/N_9.jpeg",
+        "classe_real": "N",
+        "classe_prevista": "S",
+        "confianca": 0.6748151779174805
+      },
+      {
+        "foto": "O/O_1.jpeg",
+        "classe_real": "O",
+        "classe_prevista": "O",
+        "confianca": 0.8542709350585938
+      },
+      {
+        "foto": "O/O_10.jpeg",
+        "classe_real": "O",
+        "classe_prevista": "E",
+        "confianca": 0.881702721118927
+      },
+      {
+        "foto": "O/O_2.jpeg",
+        "classe_real": "O",
+        "classe_prevista": "C",
+        "confianca": 0.7842626571655273
+      },
+      {
+        "foto": "O/O_3.jpeg",
+        "classe_real": "O",
+        "classe_prevista": "O",
+        "confianca": 0.8068222403526306
+      },
+      {
+        "foto": "O/O_4.jpeg",
+        "classe_real": "O",
+        "classe_prevista": "O",
+        "confianca": 0.8748053312301636
+      },
+      {
+        "foto": "O/O_5.jpeg",
+        "classe_real": "O",
+        "classe_prevista": "E",
+        "confianca": 0.464129239320755
+      },
+      {
+        "foto": "O/O_6.jpeg",
+        "classe_real": "O",
+        "classe_prevista": "E",
+        "confianca": 0.8744551539421082
+      },
+      {
+        "foto": "O/O_7.jpeg",
+        "classe_real": "O",
+        "classe_prevista": "E",
+        "confianca": 0.8551704287528992
+      },
+      {
+        "foto": "O/O_8.jpeg",
+        "classe_real": "O",
+        "classe_prevista": "E",
+        "confianca": 0.7796300649642944
+      },
+      {
+        "foto": "O/O_9.jpeg",
+        "classe_real": "O",
+        "classe_prevista": "E",
+        "confianca": 0.4846680760383606
+      },
+      {
+        "foto": "P/P_1.jpeg",
+        "classe_real": "P",
+        "classe_prevista": "C",
+        "confianca": 0.7857856750488281
+      },
+      {
+        "foto": "P/P_10.jpeg",
+        "classe_real": "P",
+        "classe_prevista": "P",
+        "confianca": 0.701101541519165
+      },
+      {
+        "foto": "P/P_2.jpeg",
+        "classe_real": "P",
+        "classe_prevista": "C",
+        "confianca": 0.5885366201400757
+      },
+      {
+        "foto": "P/P_3.jpeg",
+        "classe_real": "P",
+        "classe_prevista": "Q",
+        "confianca": 0.6654417514801025
+      },
+      {
+        "foto": "P/P_4.jpeg",
+        "classe_real": "P",
+        "classe_prevista": "O",
+        "confianca": 0.5234211087226868
+      },
+      {
+        "foto": "P/P_5.jpeg",
+        "classe_real": "P",
+        "classe_prevista": "P",
+        "confianca": 0.85349041223526
+      },
+      {
+        "foto": "P/P_6.jpeg",
+        "classe_real": "P",
+        "classe_prevista": "P",
+        "confianca": 0.6258759498596191
+      },
+      {
+        "foto": "P/P_7.jpeg",
+        "classe_real": "P",
+        "classe_prevista": "P",
+        "confianca": 0.40505191683769226
+      },
+      {
+        "foto": "P/P_8.jpeg",
+        "classe_real": "P",
+        "classe_prevista": "J",
+        "confianca": 0.2909880578517914
+      },
+      {
+        "foto": "P/P_9.jpeg",
+        "classe_real": "P",
+        "classe_prevista": "P",
+        "confianca": 0.21174919605255127
+      },
+      {
+        "foto": "Q/Q_1.jpeg",
+        "classe_real": "Q",
+        "classe_prevista": "C",
+        "confianca": 0.7115512490272522
+      },
+      {
+        "foto": "Q/Q_10.jpeg",
+        "classe_real": "Q",
+        "classe_prevista": "J",
+        "confianca": 0.8778076171875
+      },
+      {
+        "foto": "Q/Q_2.jpeg",
+        "classe_real": "Q",
+        "classe_prevista": "C",
+        "confianca": 0.8209201693534851
+      },
+      {
+        "foto": "Q/Q_3.jpeg",
+        "classe_real": "Q",
+        "classe_prevista": "Q",
+        "confianca": 0.964607298374176
+      },
+      {
+        "foto": "Q/Q_4.jpeg",
+        "classe_real": "Q",
+        "classe_prevista": "Q",
+        "confianca": 0.8903878331184387
+      },
+      {
+        "foto": "Q/Q_5.jpeg",
+        "classe_real": "Q",
+        "classe_prevista": "Q",
+        "confianca": 0.9636752605438232
+      },
+      {
+        "foto": "Q/Q_6.jpeg",
+        "classe_real": "Q",
+        "classe_prevista": "P",
+        "confianca": 0.4057592451572418
+      },
+      {
+        "foto": "Q/Q_7.jpeg",
+        "classe_real": "Q",
+        "classe_prevista": "J",
+        "confianca": 0.8754386305809021
+      },
+      {
+        "foto": "Q/Q_8.jpeg",
+        "classe_real": "Q",
+        "classe_prevista": "J",
+        "confianca": 0.7446103692054749
+      },
+      {
+        "foto": "Q/Q_9.jpeg",
+        "classe_real": "Q",
+        "classe_prevista": "J",
+        "confianca": 0.4679918587207794
+      },
+      {
+        "foto": "R/R_1.jpeg",
+        "classe_real": "R",
+        "classe_prevista": "space",
+        "confianca": 0.32226794958114624
+      },
+      {
+        "foto": "R/R_10.jpeg",
+        "classe_real": "R",
+        "classe_prevista": "I",
+        "confianca": 0.6625960469245911
+      },
+      {
+        "foto": "R/R_2.jpeg",
+        "classe_real": "R",
+        "classe_prevista": "W",
+        "confianca": 0.7036793231964111
+      },
+      {
+        "foto": "R/R_3.jpeg",
+        "classe_real": "R",
+        "classe_prevista": "W",
+        "confianca": 0.3394352197647095
+      },
+      {
+        "foto": "R/R_4.jpeg",
+        "classe_real": "R",
+        "classe_prevista": "B",
+        "confianca": 0.7299154996871948
+      },
+      {
+        "foto": "R/R_5.jpeg",
+        "classe_real": "R",
+        "classe_prevista": "X",
+        "confianca": 0.7074345350265503
+      },
+      {
+        "foto": "R/R_6.jpeg",
+        "classe_real": "R",
+        "classe_prevista": "I",
+        "confianca": 0.6319260597229004
+      },
+      {
+        "foto": "R/R_7.jpeg",
+        "classe_real": "R",
+        "classe_prevista": "I",
+        "confianca": 0.7650187611579895
+      },
+      {
+        "foto": "R/R_8.jpeg",
+        "classe_real": "R",
+        "classe_prevista": "R",
+        "confianca": 0.4438749849796295
+      },
+      {
+        "foto": "R/R_9.jpeg",
+        "classe_real": "R",
+        "classe_prevista": "I",
+        "confianca": 0.8435671329498291
+      },
+      {
+        "foto": "S/S_1.jpeg",
+        "classe_real": "S",
+        "classe_prevista": "E",
+        "confianca": 0.9974547028541565
+      },
+      {
+        "foto": "S/S_10.jpeg",
+        "classe_real": "S",
+        "classe_prevista": "E",
+        "confianca": 0.9723787903785706
+      },
+      {
+        "foto": "S/S_2.jpeg",
+        "classe_real": "S",
+        "classe_prevista": "E",
+        "confianca": 0.9968453049659729
+      },
+      {
+        "foto": "S/S_3.jpeg",
+        "classe_real": "S",
+        "classe_prevista": "W",
+        "confianca": 0.3933594822883606
+      },
+      {
+        "foto": "S/S_4.jpeg",
+        "classe_real": "S",
+        "classe_prevista": "E",
+        "confianca": 0.9101232886314392
+      },
+      {
+        "foto": "S/S_5.jpeg",
+        "classe_real": "S",
+        "classe_prevista": "E",
+        "confianca": 0.9314228296279907
+      },
+      {
+        "foto": "S/S_6.jpeg",
+        "classe_real": "S",
+        "classe_prevista": "E",
+        "confianca": 0.8210107684135437
+      },
+      {
+        "foto": "S/S_7.jpeg",
+        "classe_real": "S",
+        "classe_prevista": "E",
+        "confianca": 0.6338983178138733
+      },
+      {
+        "foto": "S/S_8.jpeg",
+        "classe_real": "S",
+        "classe_prevista": "S",
+        "confianca": 0.7180143594741821
+      },
+      {
+        "foto": "S/S_9.jpeg",
+        "classe_real": "S",
+        "classe_prevista": "S",
+        "confianca": 0.682955265045166
+      },
+      {
+        "foto": "T/T_1.jpeg",
+        "classe_real": "T",
+        "classe_prevista": "E",
+        "confianca": 0.8532535433769226
+      },
+      {
+        "foto": "T/T_10.jpeg",
+        "classe_real": "T",
+        "classe_prevista": "T",
+        "confianca": 0.8319168090820312
+      },
+      {
+        "foto": "T/T_2.jpeg",
+        "classe_real": "T",
+        "classe_prevista": "S",
+        "confianca": 0.9137858748435974
+      },
+      {
+        "foto": "T/T_3.jpeg",
+        "classe_real": "T",
+        "classe_prevista": "Y",
+        "confianca": 0.4168904423713684
+      },
+      {
+        "foto": "T/T_4.jpeg",
+        "classe_real": "T",
+        "classe_prevista": "N",
+        "confianca": 0.5571026802062988
+      },
+      {
+        "foto": "T/T_5.jpeg",
+        "classe_real": "T",
+        "classe_prevista": "E",
+        "confianca": 0.5685820579528809
+      },
+      {
+        "foto": "T/T_6.jpeg",
+        "classe_real": "T",
+        "classe_prevista": "T",
+        "confianca": 0.7083472013473511
+      },
+      {
+        "foto": "T/T_7.jpeg",
+        "classe_real": "T",
+        "classe_prevista": "E",
+        "confianca": 0.47589075565338135
+      },
+      {
+        "foto": "T/T_8.jpeg",
+        "classe_real": "T",
+        "classe_prevista": "T",
+        "confianca": 0.8462887406349182
+      },
+      {
+        "foto": "T/T_9.jpeg",
+        "classe_real": "T",
+        "classe_prevista": "E",
+        "confianca": 0.44577741622924805
+      },
+      {
+        "foto": "U/U_1.jpeg",
+        "classe_real": "U",
+        "classe_prevista": "W",
+        "confianca": 0.6313958764076233
+      },
+      {
+        "foto": "U/U_10.jpeg",
+        "classe_real": "U",
+        "classe_prevista": "E",
+        "confianca": 0.720625638961792
+      },
+      {
+        "foto": "U/U_2.jpeg",
+        "classe_real": "U",
+        "classe_prevista": "W",
+        "confianca": 0.7995903491973877
+      },
+      {
+        "foto": "U/U_3.jpeg",
+        "classe_real": "U",
+        "classe_prevista": "V",
+        "confianca": 0.7164521217346191
+      },
+      {
+        "foto": "U/U_4.jpeg",
+        "classe_real": "U",
+        "classe_prevista": "B",
+        "confianca": 0.5323407649993896
+      },
+      {
+        "foto": "U/U_5.jpeg",
+        "classe_real": "U",
+        "classe_prevista": "E",
+        "confianca": 0.3014518618583679
+      },
+      {
+        "foto": "U/U_6.jpeg",
+        "classe_real": "U",
+        "classe_prevista": "E",
+        "confianca": 0.6252108216285706
+      },
+      {
+        "foto": "U/U_7.jpeg",
+        "classe_real": "U",
+        "classe_prevista": "E",
+        "confianca": 0.6999467015266418
+      },
+      {
+        "foto": "U/U_8.jpeg",
+        "classe_real": "U",
+        "classe_prevista": "E",
+        "confianca": 0.6103203892707825
+      },
+      {
+        "foto": "U/U_9.jpeg",
+        "classe_real": "U",
+        "classe_prevista": "E",
+        "confianca": 0.7646413445472717
+      },
+      {
+        "foto": "V/V_1.jpeg",
+        "classe_real": "V",
+        "classe_prevista": "W",
+        "confianca": 0.8766857385635376
+      },
+      {
+        "foto": "V/V_10.jpeg",
+        "classe_real": "V",
+        "classe_prevista": "W",
+        "confianca": 0.6097621321678162
+      },
+      {
+        "foto": "V/V_2.jpeg",
+        "classe_real": "V",
+        "classe_prevista": "W",
+        "confianca": 0.9990717172622681
+      },
+      {
+        "foto": "V/V_3.jpeg",
+        "classe_real": "V",
+        "classe_prevista": "W",
+        "confianca": 0.9962072372436523
+      },
+      {
+        "foto": "V/V_4.jpeg",
+        "classe_real": "V",
+        "classe_prevista": "V",
+        "confianca": 0.9169428944587708
+      },
+      {
+        "foto": "V/V_5.jpeg",
+        "classe_real": "V",
+        "classe_prevista": "V",
+        "confianca": 0.9415718913078308
+      },
+      {
+        "foto": "V/V_6.jpeg",
+        "classe_real": "V",
+        "classe_prevista": "W",
+        "confianca": 0.6198686361312866
+      },
+      {
+        "foto": "V/V_7.jpeg",
+        "classe_real": "V",
+        "classe_prevista": "K",
+        "confianca": 0.34622111916542053
+      },
+      {
+        "foto": "V/V_8.jpeg",
+        "classe_real": "V",
+        "classe_prevista": "K",
+        "confianca": 0.5535616278648376
+      },
+      {
+        "foto": "V/V_9.jpeg",
+        "classe_real": "V",
+        "classe_prevista": "V",
+        "confianca": 0.6126374006271362
+      },
+      {
+        "foto": "W/W_1.jpeg",
+        "classe_real": "W",
+        "classe_prevista": "W",
+        "confianca": 0.9995198249816895
+      },
+      {
+        "foto": "W/W_10.jpeg",
+        "classe_real": "W",
+        "classe_prevista": "W",
+        "confianca": 0.9966932535171509
+      },
+      {
+        "foto": "W/W_2.jpeg",
+        "classe_real": "W",
+        "classe_prevista": "W",
+        "confianca": 0.9999210834503174
+      },
+      {
+        "foto": "W/W_3.jpeg",
+        "classe_real": "W",
+        "classe_prevista": "W",
+        "confianca": 0.9940726161003113
+      },
+      {
+        "foto": "W/W_4.jpeg",
+        "classe_real": "W",
+        "classe_prevista": "W",
+        "confianca": 0.9836243391036987
+      },
+      {
+        "foto": "W/W_5.jpeg",
+        "classe_real": "W",
+        "classe_prevista": "W",
+        "confianca": 0.9639116525650024
+      },
+      {
+        "foto": "W/W_6.jpeg",
+        "classe_real": "W",
+        "classe_prevista": "W",
+        "confianca": 0.9989783763885498
+      },
+      {
+        "foto": "W/W_7.jpeg",
+        "classe_real": "W",
+        "classe_prevista": "W",
+        "confianca": 0.9992570281028748
+      },
+      {
+        "foto": "W/W_8.jpeg",
+        "classe_real": "W",
+        "classe_prevista": "W",
+        "confianca": 0.9997169375419617
+      },
+      {
+        "foto": "W/W_9.jpeg",
+        "classe_real": "W",
+        "classe_prevista": "W",
+        "confianca": 0.9962387084960938
+      },
+      {
+        "foto": "X/X_1.jpeg",
+        "classe_real": "X",
+        "classe_prevista": "X",
+        "confianca": 0.8171244859695435
+      },
+      {
+        "foto": "X/X_10.jpeg",
+        "classe_real": "X",
+        "classe_prevista": "I",
+        "confianca": 0.9741566181182861
+      },
+      {
+        "foto": "X/X_2.jpeg",
+        "classe_real": "X",
+        "classe_prevista": "X",
+        "confianca": 0.2966602146625519
+      },
+      {
+        "foto": "X/X_3.jpeg",
+        "classe_real": "X",
+        "classe_prevista": "S",
+        "confianca": 0.4147406816482544
+      },
+      {
+        "foto": "X/X_4.jpeg",
+        "classe_real": "X",
+        "classe_prevista": "X",
+        "confianca": 0.7367294430732727
+      },
+      {
+        "foto": "X/X_5.jpeg",
+        "classe_real": "X",
+        "classe_prevista": "X",
+        "confianca": 0.9046099185943604
+      },
+      {
+        "foto": "X/X_6.jpeg",
+        "classe_real": "X",
+        "classe_prevista": "E",
+        "confianca": 0.40578097105026245
+      },
+      {
+        "foto": "X/X_7.jpeg",
+        "classe_real": "X",
+        "classe_prevista": "I",
+        "confianca": 0.6831715106964111
+      },
+      {
+        "foto": "X/X_8.jpeg",
+        "classe_real": "X",
+        "classe_prevista": "E",
+        "confianca": 0.6422393321990967
+      },
+      {
+        "foto": "X/X_9.jpeg",
+        "classe_real": "X",
+        "classe_prevista": "E",
+        "confianca": 0.7271037697792053
+      },
+      {
+        "foto": "Y/Y_1.jpeg",
+        "classe_real": "Y",
+        "classe_prevista": "W",
+        "confianca": 0.9991068243980408
+      },
+      {
+        "foto": "Y/Y_10.jpeg",
+        "classe_real": "Y",
+        "classe_prevista": "Y",
+        "confianca": 0.9251158237457275
+      },
+      {
+        "foto": "Y/Y_2.jpeg",
+        "classe_real": "Y",
+        "classe_prevista": "W",
+        "confianca": 0.8703160285949707
+      },
+      {
+        "foto": "Y/Y_3.jpeg",
+        "classe_real": "Y",
+        "classe_prevista": "W",
+        "confianca": 0.5093948841094971
+      },
+      {
+        "foto": "Y/Y_4.jpeg",
+        "classe_real": "Y",
+        "classe_prevista": "Y",
+        "confianca": 0.9605055451393127
+      },
+      {
+        "foto": "Y/Y_5.jpeg",
+        "classe_real": "Y",
+        "classe_prevista": "Y",
+        "confianca": 0.9812037348747253
+      },
+      {
+        "foto": "Y/Y_6.jpeg",
+        "classe_real": "Y",
+        "classe_prevista": "Y",
+        "confianca": 0.9447656273841858
+      },
+      {
+        "foto": "Y/Y_7.jpeg",
+        "classe_real": "Y",
+        "classe_prevista": "Y",
+        "confianca": 0.652901828289032
+      },
+      {
+        "foto": "Y/Y_8.jpeg",
+        "classe_real": "Y",
+        "classe_prevista": "Y",
+        "confianca": 0.5033591389656067
+      },
+      {
+        "foto": "Y/Y_9.jpeg",
+        "classe_real": "Y",
+        "classe_prevista": "Y",
+        "confianca": 0.9902269840240479
+      },
+      {
+        "foto": "Z/Z_1.jpeg",
+        "classe_real": "Z",
+        "classe_prevista": "Y",
+        "confianca": 0.6537469029426575
+      },
+      {
+        "foto": "Z/Z_10.jpeg",
+        "classe_real": "Z",
+        "classe_prevista": "I",
+        "confianca": 0.8557839393615723
+      },
+      {
+        "foto": "Z/Z_2.jpeg",
+        "classe_real": "Z",
+        "classe_prevista": "W",
+        "confianca": 0.5866710543632507
+      },
+      {
+        "foto": "Z/Z_3.jpeg",
+        "classe_real": "Z",
+        "classe_prevista": "W",
+        "confianca": 0.9629905819892883
+      },
+      {
+        "foto": "Z/Z_4.jpeg",
+        "classe_real": "Z",
+        "classe_prevista": "Y",
+        "confianca": 0.9194931983947754
+      },
+      {
+        "foto": "Z/Z_5.jpeg",
+        "classe_real": "Z",
+        "classe_prevista": "V",
+        "confianca": 0.38713404536247253
+      },
+      {
+        "foto": "Z/Z_6.jpeg",
+        "classe_real": "Z",
+        "classe_prevista": "I",
+        "confianca": 0.6448465585708618
+      },
+      {
+        "foto": "Z/Z_7.jpeg",
+        "classe_real": "Z",
+        "classe_prevista": "I",
+        "confianca": 0.8144187331199646
+      },
+      {
+        "foto": "Z/Z_8.jpeg",
+        "classe_real": "Z",
+        "classe_prevista": "I",
+        "confianca": 0.8310821056365967
+      },
+      {
+        "foto": "Z/Z_9.jpeg",
+        "classe_real": "Z",
+        "classe_prevista": "I",
+        "confianca": 0.6334379315376282
+      },
+      {
+        "foto": "del/del_1.jpeg",
+        "classe_real": "del",
+        "classe_prevista": "del",
+        "confianca": 0.8742110729217529
+      },
+      {
+        "foto": "del/del_10.jpeg",
+        "classe_real": "del",
+        "classe_prevista": "del",
+        "confianca": 0.7012873291969299
+      },
+      {
+        "foto": "del/del_2.jpeg",
+        "classe_real": "del",
+        "classe_prevista": "del",
+        "confianca": 0.9990705847740173
+      },
+      {
+        "foto": "del/del_3.jpeg",
+        "classe_real": "del",
+        "classe_prevista": "del",
+        "confianca": 0.7700442671775818
+      },
+      {
+        "foto": "del/del_4.jpeg",
+        "classe_real": "del",
+        "classe_prevista": "Q",
+        "confianca": 0.3914349675178528
+      },
+      {
+        "foto": "del/del_5.jpeg",
+        "classe_real": "del",
+        "classe_prevista": "del",
+        "confianca": 0.995802104473114
+      },
+      {
+        "foto": "del/del_6.jpeg",
+        "classe_real": "del",
+        "classe_prevista": "del",
+        "confianca": 0.727701723575592
+      },
+      {
+        "foto": "del/del_7.jpeg",
+        "classe_real": "del",
+        "classe_prevista": "del",
+        "confianca": 0.7647765874862671
+      },
+      {
+        "foto": "del/del_8.jpeg",
+        "classe_real": "del",
+        "classe_prevista": "del",
+        "confianca": 0.8300106525421143
+      },
+      {
+        "foto": "del/del_9.jpeg",
+        "classe_real": "del",
+        "classe_prevista": "del",
+        "confianca": 0.738213837146759
+      },
+      {
+        "foto": "nothing/nothing_1.jpeg",
+        "classe_real": "nothing",
+        "classe_prevista": "Z",
+        "confianca": 0.5382453799247742
+      },
+      {
+        "foto": "nothing/nothing_10.jpeg",
+        "classe_real": "nothing",
+        "classe_prevista": "S",
+        "confianca": 0.4649413824081421
+      },
+      {
+        "foto": "nothing/nothing_2.jpeg",
+        "classe_real": "nothing",
+        "classe_prevista": "del",
+        "confianca": 0.29792022705078125
+      },
+      {
+        "foto": "nothing/nothing_3.jpeg",
+        "classe_real": "nothing",
+        "classe_prevista": "Z",
+        "confianca": 0.45093825459480286
+      },
+      {
+        "foto": "nothing/nothing_4.jpeg",
+        "classe_real": "nothing",
+        "classe_prevista": "M",
+        "confianca": 0.2888473868370056
+      },
+      {
+        "foto": "nothing/nothing_5.jpeg",
+        "classe_real": "nothing",
+        "classe_prevista": "T",
+        "confianca": 0.30449432134628296
+      },
+      {
+        "foto": "nothing/nothing_6.jpeg",
+        "classe_real": "nothing",
+        "classe_prevista": "S",
+        "confianca": 0.6539992094039917
+      },
+      {
+        "foto": "nothing/nothing_7.jpeg",
+        "classe_real": "nothing",
+        "classe_prevista": "S",
+        "confianca": 0.3244363069534302
+      },
+      {
+        "foto": "nothing/nothing_8.jpeg",
+        "classe_real": "nothing",
+        "classe_prevista": "S",
+        "confianca": 0.48856401443481445
+      },
+      {
+        "foto": "nothing/nothing_9.jpeg",
+        "classe_real": "nothing",
+        "classe_prevista": "S",
+        "confianca": 0.3683929741382599
+      },
+      {
+        "foto": "space/space_1.jpeg",
+        "classe_real": "space",
+        "classe_prevista": "E",
+        "confianca": 0.4686886966228485
+      },
+      {
+        "foto": "space/space_10.jpeg",
+        "classe_real": "space",
+        "classe_prevista": "X",
+        "confianca": 0.8482747673988342
+      },
+      {
+        "foto": "space/space_2.jpeg",
+        "classe_real": "space",
+        "classe_prevista": "space",
+        "confianca": 0.8936741352081299
+      },
+      {
+        "foto": "space/space_3.jpeg",
+        "classe_real": "space",
+        "classe_prevista": "Y",
+        "confianca": 0.8813048601150513
+      },
+      {
+        "foto": "space/space_4.jpeg",
+        "classe_real": "space",
+        "classe_prevista": "X",
+        "confianca": 0.47046080231666565
+      },
+      {
+        "foto": "space/space_5.jpeg",
+        "classe_real": "space",
+        "classe_prevista": "X",
+        "confianca": 0.433450847864151
+      },
+      {
+        "foto": "space/space_6.jpeg",
+        "classe_real": "space",
+        "classe_prevista": "X",
+        "confianca": 0.7907273173332214
+      },
+      {
+        "foto": "space/space_7.jpeg",
+        "classe_real": "space",
+        "classe_prevista": "Z",
+        "confianca": 0.7906286716461182
+      },
+      {
+        "foto": "space/space_8.jpeg",
+        "classe_real": "space",
+        "classe_prevista": "Z",
+        "confianca": 0.5362502932548523
+      },
+      {
+        "foto": "space/space_9.jpeg",
+        "classe_real": "space",
+        "classe_prevista": "Z",
+        "confianca": 0.5138212442398071
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "learning_rate": 1e-05,
+  "seed": 42,
+  "imagens_treino": 20300,
+  "camadas_base_ajustadas": [
+    "block7a_expand_conv",
+    "block7a_dwconv",
+    "block7a_se_reduce",
+    "block7a_se_expand",
+    "block7a_project_conv",
+    "top_conv"
+  ],
+  "historico": {
+    "accuracy": [
+      0.9977832436561584,
+      0.998522162437439
+    ],
+    "loss": [
+      0.00921715423464775,
+      0.005577062722295523
+    ],
+    "val_accuracy": [
+      0.9963218569755554,
+      0.996781587600708
+    ],
+    "val_loss": [
+      0.01137864962220192,
+      0.010326730087399483
+    ]
+  },
+  "melhor_epoca": 2,
+  "comparacao": [
+    {
+      "modelo": "modelo_final.keras",
+      "conjunto": "Validação Kaggle",
+      "imagens": 4350,
+      "acertos": 4329,
+      "accuracy": 0.9951724137931034,
+      "f1_macro": 0.9951690705150796,
+      "acertos_confianca_95": 4203,
+      "erros_confianca_95": 3
+    },
+    {
+      "modelo": "modelo_final.keras",
+      "conjunto": "Fotos próprias",
+      "imagens": 290,
+      "acertos": 105,
+      "accuracy": 0.3620689655172414,
+      "f1_macro": 0.35452582200253285,
+      "acertos_confianca_95": 37,
+      "erros_confianca_95": 45
+    },
+    {
+      "modelo": "modelo_fine_tuning.keras",
+      "conjunto": "Validação Kaggle",
+      "imagens": 4350,
+      "acertos": 4336,
+      "accuracy": 0.9967816091954023,
+      "f1_macro": 0.9967861306212348,
+      "acertos_confianca_95": 4280,
+      "erros_confianca_95": 2
+    },
+    {
+      "modelo": "modelo_fine_tuning.keras",
+      "conjunto": "Fotos próprias",
+      "imagens": 290,
+      "acertos": 104,
+      "accuracy": 0.3586206896551724,
+      "f1_macro": 0.3363962155450644,
+      "acertos_confianca_95": 45,
+      "erros_confianca_95": 60
+    }
+  ]
+}

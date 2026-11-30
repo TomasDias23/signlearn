@@ -1,0 +1,21 @@
+{
+  "modelo": "modelo_final.keras",
+  "numero_fotos": 290,
+  "lado_relativo_ao_menor_lado": 0.8,
+  "referencia": {
+    "acertos": 105,
+    "accuracy": 0.3620689655172414,
+    "f1_macro": 0.35452582200253285,
+    "erros_confianca_95": 45,
+    "acertos_confianca_95": 37
+  },
+  "recorte_central_80": {
+    "acertos": 89,
+    "accuracy": 0.30689655172413793,
+    "f1_macro": 0.2984121527439059,
+    "erros_confianca_95": 36,
+    "acertos_confianca_95": 27
+  },
+  "erros_corrigidos": 15,
+  "acertos_perdidos": 31
+}

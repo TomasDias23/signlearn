@@ -1,0 +1,34 @@
+{
+  "arquitetura": "EfficientNetB0",
+  "seed": 42,
+  "resolucao": [
+    160,
+    160
+  ],
+  "batch_size": 32,
+  "epocas": 10,
+  "neuronios": 128,
+  "dropout": 0.2,
+  "learning_rate": 0.001,
+  "imagens_treino": 5075,
+  "imagens_transformadas_no_segundo_treino": 2523,
+  "imagens_validacao": 4350,
+  "brilho": 0.08,
+  "contraste": 0.1,
+  "deslocamento": 0.05,
+  "resultados": {
+    "original": {
+      "melhor_epoca": 10,
+      "acertos": 4289,
+      "accuracy_val": 0.9859770114942529,
+      "f1_macro_val": 0.9859655539461546
+    },
+    "com_aumento": {
+      "melhor_epoca": 10,
+      "acertos": 4276,
+      "accuracy_val": 0.9829885057471265,
+      "f1_macro_val": 0.9830204022637228
+    }
+  },
+  "preenchimento": "nearest"
+}

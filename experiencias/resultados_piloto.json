@@ -1,0 +1,48 @@
+{
+  "configuracao": {
+    "seed": 42,
+    "imagens_treino": 5075,
+    "imagens_validacao": 4350,
+    "resolucao": [
+      160,
+      160
+    ],
+    "batch_size": 32,
+    "epocas": 10,
+    "neuronios": 128,
+    "dropout": 0.2,
+    "learning_rate": 0.001,
+    "tensorflow": "2.22.0-rc0",
+    "keras": "3.16.0.dev2026093004",
+    "threads_intra_op": "4",
+    "threads_inter_op": "2"
+  },
+  "resultados": {
+    "MobileNetV2": {
+      "accuracy_val": 0.960919540229885,
+      "f1_macro_val": 0.9609999823326951,
+      "melhor_epoca": 8,
+      "parametros_totais": 2425693,
+      "parametros_treinaveis": 167709,
+      "tempo_extracao_train_s": 21.570952700218186,
+      "tempo_extracao_val_s": 16.808192000025883,
+      "tempo_treino_topo_s": 4.3151339998003095,
+      "tempo_piloto_s": 42.69427870004438,
+      "latencia_mediana_ms": 1114.9057500297204,
+      "latencia_p95_ms": 1170.4626251477748
+    },
+    "EfficientNetB0": {
+      "accuracy_val": 0.9859770114942529,
+      "f1_macro_val": 0.9859655539461546,
+      "melhor_epoca": 10,
+      "parametros_totais": 4217280,
+      "parametros_treinaveis": 167709,
+      "tempo_extracao_train_s": 29.01046790019609,
+      "tempo_extracao_val_s": 23.594518800033256,
+      "tempo_treino_topo_s": 4.3649171001743525,
+      "tempo_piloto_s": 56.9699038004037,
+      "latencia_mediana_ms": 1415.0965500157326,
+      "latencia_p95_ms": 1497.67483494943
+    }
+  }
+}

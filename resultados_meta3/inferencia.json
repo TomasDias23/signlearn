@@ -1,0 +1,45 @@
+{
+  "modelo": "modelo_final.keras",
+  "classes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z",
+    "del",
+    "nothing",
+    "space"
+  ],
+  "resolucao": [
+    160,
+    160
+  ],
+  "formato": "RGB",
+  "intervalo_pixeis": [
+    0,
+    255
+  ],
+  "fotografias": "Corrigir EXIF, converter para RGB, recortar o quadrado central e redimensionar com interpolação bilinear.",
+  "saida": "Softmax na ordem de classes indicada."
+}
