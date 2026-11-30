@@ -1,6 +1,6 @@
 streamlit==1.67.0
-tensorflow==2.22.0rc0
-keras-nightly==3.16.0.dev2026093004
-numpy==2.5.3
-Pillow==12.3.0
 streamlit-local-storage==0.0.25
+tensorflow==2.22.0rc0
+keras-nightly==3.16.0.dev2026100104
+numpy==2.5.3
+pillow==12.3.0
