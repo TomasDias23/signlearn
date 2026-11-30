@@ -1,6 +1,14 @@
 # SignLearn · Meta III
 
-## Abrir a aplicação
+## Aplicação web (link público)
+
+**https://signlearn-ic.streamlit.app/**
+
+A aplicação está publicada no Streamlit Community Cloud e abre sem login.
+Se estiver em suspensão por inatividade (acontece após 12 horas sem visitas),
+carregar em **Yes, get this app back up!** e esperar cerca de um minuto.
+
+## Abrir a aplicação localmente
 
 Na pasta do projeto, com o ambiente Python ativo, executar:
 
@@ -21,6 +29,11 @@ sua tentativa com a ilustração. Os dois modos usam a mesma previsão e mostram
 inconclusivo. A partir de 95% apresenta a classe como hipótese. Nas fotografias
 próprias, 45 das 82 previsões acima ou iguais a este limiar estavam erradas.
 O botão **Testar outra fotografia** limpa a tentativa e conserva a letra escolhida.
+
+No topo, a caixa **Dias seguidos** conta os dias consecutivos em que o utilizador
+analisou pelo menos uma fotografia (conta a tentativa, não o acerto) e mostra a
+semana atual. As datas ficam guardadas no navegador de cada utilizador. A
+aplicação usa para isso o pacote `streamlit-local-storage`.
 
 A fotografia de enquadramento é da coleção própria da Meta I. As ilustrações foram
 recortadas do alfabeto de Darren Stone, publicado em domínio público, e agrupadas
