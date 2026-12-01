@@ -1,4 +1,5 @@
 from datetime import date, datetime, timedelta
+from hashlib import sha256
 from pathlib import Path
 import json
 
@@ -144,12 +145,35 @@ def todos_os_dias():
 espaco_sequencia = st.empty()
 desenhar_sequencia(espaco_sequencia, todos_os_dias())
 
-modo = st.segmented_control("Modo", ["Reconhecer", "Aprender"], default="Reconhecer",
+modo = st.segmented_control("Modo", ["Reconhecer", "Aprender", "Comparar"], default="Reconhecer",
                             required=True, label_visibility="collapsed")
 st.divider()
 
 letra = None
-st.header("Reconhecer um gesto" if modo == "Reconhecer" else "Praticar uma letra")
+st.header({"Reconhecer": "Reconhecer um gesto", "Aprender": "Praticar uma letra",
+           "Comparar": "Comparar os dois modelos"}[modo])
+if modo == "Comparar":
+    real = st.selectbox("Gesto que vais fotografar", classes, index=None,
+                        format_func=lambda c: NOMES.get(c, c), placeholder="Escolhe o gesto antes da captura")
+    minimo = st.select_slider("Limiar comum aos dois modelos (%)", [70, 80, 85, 90, 95], value=95)
+    registos = st.session_state.setdefault("comparacoes", {})
+    if registos:
+        resumo = []
+        for nome_modelo in ("Original", "Treino misto"):
+            certas = erradas = 0
+            for registo in registos.values():
+                classe_prevista, pontuacao = registo[nome_modelo]
+                if pontuacao >= minimo / 100:
+                    if classe_prevista == registo["real"]:
+                        certas += 1
+                    else:
+                        erradas += 1
+            resumo.append({"Modelo": nome_modelo, "Corretas": certas, "Erradas": erradas,
+                           "Rejeitadas": len(registos) - certas - erradas})
+        st.table(resumo)
+        st.caption(f"{len(registos)} fotografias registadas nesta sessão. O limiar atual aplica-se a todas.")
+    if real is None:
+        st.stop()
 guia, captura = st.columns([1, 1.5], gap="medium")
 with guia, st.container(border=True):
     if modo == "Aprender":
@@ -169,7 +193,8 @@ if "tentativa" not in st.session_state:
     st.session_state.tentativa = 0
 with captura:
     origem = st.radio("A tua fotografia", ["Ficheiro", "Webcam"], horizontal=True)
-    chave = f"{modo}-{letra}-{origem}-{st.session_state.tentativa}"
+    alvo = real if modo == "Comparar" else letra
+    chave = f"{modo}-{alvo}-{origem}-{st.session_state.tentativa}"
     if origem == "Ficheiro":
         foto = st.file_uploader("Carregar fotografia", type=["jpg", "jpeg", "png"], key=chave)
     else:
@@ -188,9 +213,35 @@ except (UnidentifiedImageError, OSError, Image.DecompressionBombError):
 
 with captura:
     st.image(imagem, caption="A tua fotografia", width=300)
+entrada = preparar_entrada(imagem, tuple(config["resolucao"]))
+if modo == "Comparar":
+    leitura = {"real": real}
+    colunas = st.columns(2)
+    for coluna, (nome_modelo, ficheiro) in zip(colunas, [
+        ("Original", "modelo_final.keras"), ("Treino misto", "modelo_treino_misto.keras")
+    ]):
+        probs = carregar_modelo(ficheiro)(entrada[None, ...], training=False).numpy()[0]
+        classe = classes[int(probs.argmax())]
+        valor = float(probs.max())
+        leitura[nome_modelo] = (classe, valor)
+        with coluna:
+            st.subheader(nome_modelo)
+            st.write(f"Primeira hipótese · {NOMES.get(classe, classe)} ({valor:.1%})")
+            if valor < minimo / 100:
+                st.write("Rejeitada pelo limiar")
+            else:
+                st.write("Aceite · coincide com o gesto" if classe == real else "Aceite · diverge do gesto")
+    codigo = sha256(entrada.tobytes()).hexdigest()
+    if codigo in registos:
+        st.caption("Esta imagem já foi registada nesta sessão.")
+    elif st.button("Registar esta comparação"):
+        registos[codigo] = leitura
+        st.rerun()
+    st.button("Testar outra fotografia", on_click=nova_tentativa)
+    st.stop()
+
 with st.spinner("A analisar o gesto…"):
     modelo = carregar_modelo(config["modelo"])
-    entrada = preparar_entrada(imagem, tuple(config["resolucao"]))
     probabilidades = modelo(entrada[None, ...], training=False).numpy()[0]
 
 if hoje() not in todos_os_dias():
