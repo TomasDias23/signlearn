@@ -11,7 +11,7 @@ from PIL import Image, ImageOps, UnidentifiedImageError
 PASTA = Path(__file__).resolve().parent
 RESULTADOS = PASTA / "resultados_meta3"
 RECURSOS = PASTA / "recursos_app"
-LIMIAR = 0.95
+LIMIAR = 0.90
 NOMES = {"del": "Apagar", "nothing": "Sem gesto", "space": "Espaço"}
 
 
@@ -155,7 +155,7 @@ st.header({"Reconhecer": "Reconhecer um gesto", "Aprender": "Praticar uma letra"
 if modo == "Comparar":
     real = st.selectbox("Gesto que vais fotografar", classes, index=None,
                         format_func=lambda c: NOMES.get(c, c), placeholder="Escolhe o gesto antes da captura")
-    minimo = st.select_slider("Limiar comum aos dois modelos (%)", [70, 80, 85, 90, 95], value=95)
+    minimo = st.select_slider("Limiar comum aos dois modelos (%)", [70, 80, 85, 90, 95], value=round(100 * LIMIAR))
     registos = st.session_state.setdefault("comparacoes", {})
     if registos:
         resumo = []
@@ -270,7 +270,7 @@ else:
         else:
             st.write(f"Estás a praticar {letra}. Compara a posição dos dedos com a referência e tenta novamente.")
 st.caption("Mesmo com uma pontuação alta, a hipótese pode estar errada. "
-           "Nas fotos do projeto, só 37 das 82 previsões com pontuação ≥ 95% estavam corretas.")
+           "Compara a posição da mão com a referência no modo Aprender.")
 
 with st.expander("Ver probabilidades das 29 classes", expanded=valor >= LIMIAR):
     st.caption("Pontuações atribuídas pelo modelo, da mais alta à mais baixa.")
