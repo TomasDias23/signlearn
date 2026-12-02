@@ -25,10 +25,32 @@ executada independentemente dos scripts de treino.
 Em **Reconhecer**, o utilizador carrega uma fotografia JPG/PNG ou tira uma
 fotografia pela webcam. Em **Aprender**, escolhe uma das 26 letras e compara a
 sua tentativa com a ilustração. Os dois modos usam a mesma previsão e mostram as
-29 probabilidades. Abaixo de 95% a aplicação indica que o reconhecimento foi
-inconclusivo. A partir de 95% apresenta a classe como hipótese. Nas fotografias
-próprias, 45 das 82 previsões acima ou iguais a este limiar estavam erradas.
+29 probabilidades. Abaixo de 90% a aplicação indica que o reconhecimento foi
+inconclusivo. A partir de 90% apresenta a classe como hipótese.
 O botão **Testar outra fotografia** limpa a tentativa e conserva a letra escolhida.
+
+Na versão local, **Comparar** aplica o modelo original e
+`resultados_meta3/modelo_treino_misto.keras` ao mesmo recorte. Escolher o gesto
+antes de tirar a fotografia e, depois, usar **Registar esta comparação** para
+contar a tentativa. O seletor de limiar recalcula as contagens para todas as
+tentativas registadas na sessão. O registo guarda as hipóteses, pontuações e
+etiquetas em memória e identifica capturas repetidas pelo recorte.
+
+As células **1 e 13** de `experiencias/experiencias_complementares.py` permitem reproduzir a comparação
+exploratória dos cinco limiares nas 145 fotos reservadas. Os resultados estão
+em `resultados_meta3/limiares_treino_misto.json`. O modelo misto a 95% foi o
+candidato inicial (39 corretas aceites, 9 erradas aceites e 97 rejeitadas).
+
+Na sessão de 1 de dezembro, os dois modelos classificaram as mesmas 21 fotografias
+novas no telemóvel. A 90%, o original aceitou 10 previsões corretas e uma errada
+e rejeitou 10 fotos. O misto aceitou 6 corretas e 2 erradas e rejeitou 13.
+O original deu as mesmas respostas a 85% e 90%. A 95% perdeu três acertos
+e continuou a aceitar um erro. Escolheu-se o original a 90% para a aplicação.
+O acerto entre as respostas apresentadas foi de 90,9% (10/11) e a cobertura
+foi de 52,4% (11/21). A sessão serviu para escolher a configuração e contém
+menos fotografias do que o número de classes. Tanto esta comparação como a das
+145 fotos reservadas são exploratórias.
+[Contagens por limiar e modelo](resultados_meta3/sessao_telemovel_2026-12-01/resultados.json)
 
 No topo, a caixa **Dias seguidos** conta os dias consecutivos em que o utilizador
 analisou pelo menos uma fotografia (conta a tentativa, não o acerto) e mostra a
@@ -41,16 +63,62 @@ por ordem alfabética para consulta local. [Ilustração original no Wikimedia C
 
 ## Organização do projeto
 
-- `SignLearn_MetaIII.py` é o ponto de entrada para os ensaios e o treino final da Meta III.
-- `preparar_dataset.py` e `dataset.json` definem a divisão comum dos dados.
-- `graficos.py` reúne as funções para gerar as figuras.
-- `experiencias/` guarda os scripts, resultados, modelos e figura dos ensaios anteriores.
+| Para consultar ou entregar | Ficheiros |
+| --- | --- |
+| Aplicação | `app.py`, `requirements.txt`, `.streamlit/`, `recursos_app/` e `resultados_meta3/inferencia.json` |
+| Modelos usados pela aplicação | `resultados_meta3/modelo_final.keras` para Reconhecer e Aprender. Comparar também carrega `resultados_meta3/modelo_treino_misto.keras`. |
+| Dados e metodologia | `preparar_dataset.py`, `dataset.json`, `SignLearn_MetaIII.py` (células 1 a 9), `graficos.py` e os módulos em `experiencias/` |
+| Excel a incluir na entrega | [resultados_entrega.xlsx](resultados_meta3/resultados_entrega.xlsx) reúne os ensaios principais, os gráficos e as comparações complementares até 02/12. A célula 9 regenera o livro de base `resultados_meta3.xlsx`. |
+| Figuras para o relatório | [Gráficos e matrizes](resultados_meta3/graficos/), [exemplos de aumento](experiencias/exemplos_aumento.png) e [exemplos de fundo branco](experiencias/exemplos_fundo_branco.png) |
+| Evidência experimental | JSON em `experiencias/` e `resultados_meta3/`, incluindo as [cinco capturas da sessão de telemóvel](resultados_meta3/sessao_telemovel_2026-12-01/) |
+
+### Conferência com o enunciado em 2 de dezembro
+
+| Requisito | Evidência e estado |
+| --- | --- |
+| Preparação, balanceamento e separação | 29 classes com 700 imagens de treino, 150 de validação e 150 de teste por classe. Conferidos os 29 000 caminhos e os conteúdos dos ficheiros por SHA-256. Os três conjuntos são disjuntos nestas duas verificações. |
+| Quatro dimensões do treino | 175, 350, 525 e 700 imagens por classe. O manifesto contém quatro subconjuntos aninhados. A folha **Tamanho do treino** e o gráfico respetivo mostram o efeito sobre o F1 de validação. |
+| Transferência de aprendizagem e otimização do topo | Piloto EfficientNetB0/MobileNetV2, GWO e Random Search com a mesma função objetivo e 20 treinos distintos por método. A configuração escolhida pelo F1 médio de três seeds foi EfficientNetB0 com Dense de 256 unidades e learning rate de 0,000684. |
+| Avaliação independente | O código usa a validação nas pesquisas e na seleção dos pesos. No teste Kaggle final houve 4 331 acertos em 4 350. As quatro métricas estão na folha **Avaliação final**, com precisão, recall e F1 em média macro. A matriz 29 × 29 foi reconciliada com os totais. |
+| Persistência e funcionalidades web | Modelo original guardado, classes ordenadas e pré-processamento RGB com recorte quadrado central e entrada 160 × 160. A aplicação suporta ficheiro, webcam, imagem submetida, 29 probabilidades e tentativas sucessivas. A sessão de telemóvel documenta 21 fotos novas. |
+| Acesso público e versão final | O endereço no topo abriu sem login. No serviço público, **Comparar** iniciou a 95% e **Reconhecer** rejeitou uma imagem sintética que o modelo local pontuou a 91,33% para `nothing`. A mensagem pública ainda cita 95%. Este teste de configuração fica fora das métricas. Falta sincronizar a aplicação publicada com a versão local a 90% e confirmar os modos **Reconhecer** e **Aprender** após a publicação. |
+
+### Decisão sobre a remoção do fundo
+
+O ensaio usou o modelo original nas mesmas 290 fotografias, com o mesmo recorte e
+limiar de 90%. O MediaPipe localizou a mão em 185 imagens e o GrabCut substituiu
+o fundo por branco. Nas outras 105, o classificador recebeu o recorte original.
+Isto incluiu as dez fotos de `nothing`, das quais seis tiveram essa classe como
+primeira hipótese nas duas versões.
+
+| Entrada | Acertos em 290 | Accuracy | F1 macro | Corretas aceites | Erradas aceites | Rejeitadas |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Recorte central original | 105 | 36,21% | 35,45% | 45 | 61 | 184 |
+| Com remoção do fundo quando houve deteção | 94 | 32,41% | 30,79% | 53 | 56 | 181 |
+
+O fundo branco permitiu aceitar mais oito respostas corretas e evitou cinco
+erros aceites. Ainda assim, houve 56 erros entre as 109 respostas apresentadas,
+o F1 macro desceu e a segmentação acrescentaria uma etapa à aplicação. Escolheu-se
+o recorte central original. Esta comparação é exploratória. A sessão das 21 fotos
+no telemóvel comparou os dois modelos com recorte central. [Previsões por fotografia](experiencias/resultados_fundo_branco.json)
+
+### Elementos pendentes para o Moodle
+
+- Relatório PDF de até 15 páginas com os seis capítulos do enunciado, bibliografia, referência às interações com IAG e ligação pública da aplicação.
+- Anexo de IAG organizado por tarefas, com o prompt integral, a resposta, a análise crítica, o contributo para o projeto e a ligação à conversa acessível sem autenticação.
+- Confirmar o limiar na versão pública e reunir o PDF, o anexo, o código, os recursos de inferência e o Excel num único ZIP. Entrega até **6 de dezembro de 2026 às 20h00**. A apresentação e defesa são obrigatórias e estão previstas para 7 e 11 de dezembro, segundo o calendário da turma.
 
 ## Executar os ensaios da Meta III
 
 Abrir `SignLearn_MetaIII.py` no Spyder e executar as células `# %%` pela
 ordem indicada. O script usa o manifesto `dataset.json`. Se for preciso
 regenerá-lo, seguir os passos em **Gerar o manifesto**.
+
+O `SignLearn_MetaIII.py` contém a implementação definitiva (células 1 a 9), que
+gera o modelo final usado na aplicação. As experiências complementares (células 10 a 14:
+MediaPipe, fine-tuning, treino misto, limiares do modelo misto e fundo branco) estão em
+`experiencias/experiencias_complementares.py`. Não fazem parte do modelo final e servem
+de evidência no relatório.
 
 O ambiente deve ter TensorFlow, Keras, NumPy, Pillow, scikit-learn, SwarmPackagePy,
 Matplotlib e openpyxl. O programa reutiliza `experiencias/modelo_signlearn.py`
@@ -76,7 +144,7 @@ Na execução completa, a célula 7b reutiliza as previsões das fotos próprias
 e calcula também as métricas do teste Kaggle.
 
 Para comparar o recorte central com a localização da mão, executar **1, 7a e 10**
-no Spyder. A célula 10 usa `mediapipe==1.2.3` e os pesos do detetor guardados em
+de `experiencias/experiencias_complementares.py` no Spyder. A célula 10 usa `mediapipe==1.2.3` e os pesos do detetor guardados em
 `experiencias/hand_landmarker.task`. Os pontos da mão definem o centro e o tamanho
 de um quadrado, com uma margem de 20% da dimensão maior da mão em cada lado,
 limitada pelas bordas da imagem. Quando o detetor não encontra mão, a foto conserva
